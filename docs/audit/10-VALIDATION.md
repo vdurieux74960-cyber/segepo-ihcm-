@@ -41,7 +41,7 @@ La mission présente utilise lecture statique, métadonnées Git, compilation de
 | Ancien GitHub | 404 avec le compte connecté | Accorder un accès lecture à l’ancien dépôt ; vérifier branches/tags/releases distants |
 | Cloud | Environnement destination ready mais runnable=false ; ancien dépôt non attaché | Rendre l’environnement exécutable et y attacher les deux dépôts |
 | ECC | Cinq adaptations retrouvées sur la fondation 000 ; trois lues manuellement ; plugin absent | Vérifier découverte et invocation dans une nouvelle tâche Cloud selon docs/ECC.md |
-| Fondation 000 | Présente uniquement sur branche séparée 3b684148, PR nº 1 non fusionnée | PR 001 empilée sur cette fondation ; aucune approbation humaine ni fusion supposée |
+| Fondation 000 | Retrouvée sur branche séparée 3b684148 ; PR nº 1 fusionnée pendant la livraison au commit 4840b479 | PR 001 raccordée puis reciblée sur main ; aucune fusion de 001 ni validation industrielle |
 | Production réelle | Non inspectée par interdiction | Faire fournir un relevé de release/configuration/programme robot dans une mission distincte autorisée |
 | Cartes divergentes | Variantes code/documentation/exports non résolues | Valider chaque fonction et registre avec preuve machine ; ne pas choisir la plus récente |
 
@@ -60,3 +60,7 @@ Coordination/architecture : coordinateur Codex, fiche change-impact en lecture m
 ### Contrôles défensifs du validateur public
 
 Le bloc public de docs/VALIDATION.md a réussi deux exécutions nominales (Python normal et optimisé). Huit cas invalides ont chacun été rejetés dans les deux modes : usage opérationnel activé, ID dupliqué, preuve absente, divergence non bloquée, maturité confirmée sans preuve, adresse Modbus affectée à une E/S non prouvée, séquence manquante et document altéré. Soit 16 rejets attendus, sans lancer l’application ni toucher un équipement. Résultats : documentary-guard-tests.json. Ces contrôles documentaires sont distincts des 83 tests applicatifs antérieurs.
+
+### Évolution distante pendant la livraison
+
+La PR 000 a été observée fusionnée le 15 décembre à 15:08:58 UTC, commit 4840b4796924dcab0580528413c4c85749474ef0. Cette fusion n’a pas été effectuée par cette mission. La PR 001 cible désormais main et reste en brouillon. Les constats « absent de main » et « fondation non fusionnée » décrivent les relevés antérieurs, conservés pour leur chronologie.
