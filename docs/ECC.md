@@ -27,6 +27,12 @@ Comparer à la ligne correspondante. Pour toute évolution, examiner le diff amo
 
 En nouvelle session à la racine, vérifier les cinq chemins .agents/skills/<nom>/SKILL.md dans Git. Codex peut indexer le nom et la description YAML pour sélection implicite ou invocation explicite par dollar suivi du nom. Contrôler les cinq noms dans le catalogue et demander à $segepo-change-impact une analyse documentaire sans écriture. Vérifier le chemin chargé. Si le catalogue Cloud ne les expose pas, lire les fiches manuellement et signaler la découverte automatique comme non validée.
 
+## Qualification 000.2
+
+Deux essais avec le client Codex 0.172.0-alpha.2 installé dans Cloud et un CODEX_HOME temporaire vierge ont interrogé skills/list avec forceReload. Les cinq fiches apparaissent activées, de portée repo, depuis /workspace/segepo-ihcm-. Le second essai confirme le même résultat depuis docs. Depuis /workspace, aucune des cinq fiches n’apparaît. Les catalogues de la conversation ne les exposaient pas non plus.
+
+Ce résultat établit l’indexation locale. Pour clôturer F-01, lancer une nouvelle tâche Cloud sur la branche publiée et suivre le test de découverte ci-dessus. Conserver le chemin de la fiche invoquée et le résultat dans la PR. Le plugin officiel ECC reste absent.
+
 ## Licence amont
 
 MIT License
