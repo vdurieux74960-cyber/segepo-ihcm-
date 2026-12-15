@@ -90,7 +90,7 @@ Causes locales constatées de multiplication :
 
 La mission présente des constats statiques datés de l’extraction, pas une réexécution des essais antérieurs. Les rapports historiques de tests ou du banc de cinq minutes, lorsqu’ils sont référencés par l’inventaire, restent limités à leurs commits, machine, modèle et périmètre : analyses manuelles CPU, transport Modbus local, aucun mouvement robot validé. Ils ne suffisent ni à OPERATIONNEL_CONFIRME en production ni à la conformité sécurité machine.
 
-Aucune mesure physique CPU/RAM/température/latence n’est réalisée ici ; aucune connexion au Pi. Les anciens journaux ne sont pas traités comme état de déploiement actuel. L’accès à l’ancien dépôt distant non confirmé et l’environnement Cloud non exploitable empêchent l’exhaustivité distante. ECC n’a pas été présumé disponible.
+Aucune mesure physique CPU/RAM/température/latence n’est réalisée ici ; aucune connexion au Pi. Les anciens journaux ne sont pas traités comme état de déploiement actuel. L’accès à l’ancien dépôt distant non confirmé et l’environnement Cloud non exploitable empêchent l’exhaustivité distante. Les adaptations ECC locales de la fondation 000 ont ensuite été retrouvées et lues manuellement ; le plugin officiel et l’invocation Cloud ne sont pas présumés disponibles.
 
 ## Recommandations de reconstruction documentaire
 

@@ -2,7 +2,7 @@
 
 Ces recommandations ne lancent aucun développement.
 
-1. **Lever les blocages de preuve.** Rendre l’environnement Cloud exécutable avec les deux dépôts, obtenir les consignes AGENTS.md de destination et vérifier l’état distant de l’ancien dépôt. Documenter l’absence d’ECC tant qu’aucune compétence validée n’est installée.
+1. **Lever les blocages de preuve.** Rendre l’environnement Cloud exécutable avec les deux dépôts, reprendre les consignes AGENTS.md de la fondation 000 et vérifier l’état distant de l’ancien dépôt. Distinguer adaptations ECC disponibles en lecture manuelle, plugin officiel absent et invocation Cloud restant à valider.
 2. **Geler les contrats métier avant le code.** Résoudre chaque divergence de registre avec des preuves datées et une validation de la configuration effectivement installée. Les valeurs transportées ne doivent jamais devenir des adresses implicites.
 3. **Séparer quatre domaines.** Sécurité matérielle indépendante ; commande robot ; contrôle caméra ; affichage/ERP. Une télémétrie Engine.IO ne devient pas un coil Modbus, et une sortie commandée ne devient pas une entrée de confirmation.
 4. **Une source documentaire de registres.** L’inventaire YAML contient les observations et variantes ; docs/MODBUS.md explique les mécanismes et renvoie aux identifiants. La future configuration opérationnelle devra être créée séparément après réception.

@@ -6,7 +6,7 @@
   "features": 81,
   "io_signals": 80,
   "sequence_diagrams": 16,
-  "publication_files_checked": 34,
+  "publication_files_checked": 50,
   "old_sources": [
     {
       "source_id": "V7-WORKTREE",
@@ -33,7 +33,9 @@
   "no_industrial_ip_published": true,
   "git_remote_old_access": "404_AUTHORIZATION_NOT_CONFIRMED",
   "cloud_environment": "READY_RUNNABLE_FALSE_OLD_REPOSITORY_NOT_ATTACHED",
-  "ecc": "UNAVAILABLE_NOT_USED",
+  "ecc": "REPOSITORY_ADAPTATIONS_MANUALLY_READ_PLUGIN_ABSENT_CLOUD_INVOCATION_UNVERIFIED",
+  "foundation_commit": "3b6841481f21411d1524408967c5d3f9e67d4069",
+  "foundation_pull_request": 1,
   "production": "NON_CONFIRMEE",
   "independent_review": "PASSED_DOCUMENTARY_SCOPE_WITH_EXTERNAL_BLOCKERS",
   "mission_closure": "BLOCKED_EXTERNAL_ACCESS_AND_INDUSTRIAL_VALIDATION"

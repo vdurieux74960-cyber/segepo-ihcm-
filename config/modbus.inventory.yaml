@@ -299,6 +299,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0001-version
   source_profile: V7-WORKTREE
   variable_name: version
@@ -362,6 +366,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0002-test_mode
   source_profile: V7-WORKTREE
   variable_name: test_mode
@@ -425,6 +433,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0003-heartbeat
   source_profile: V7-WORKTREE
   variable_name: heartbeat
@@ -488,6 +500,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0004-request_id
   source_profile: V7-WORKTREE
   variable_name: request_id
@@ -551,6 +567,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0005-command
   source_profile: V7-WORKTREE
   variable_name: command
@@ -614,6 +634,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0006-reserved_6
   source_profile: V7-WORKTREE
   variable_name: reserved_6
@@ -677,6 +701,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0007-test_value
   source_profile: V7-WORKTREE
   variable_name: test_value
@@ -740,6 +768,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0008-vision_state
   source_profile: V7-WORKTREE
   variable_name: vision_state
@@ -803,6 +835,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0009-vision_phase
   source_profile: V7-WORKTREE
   variable_name: vision_phase
@@ -866,6 +902,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0010-vision_result
   source_profile: V7-WORKTREE
   variable_name: vision_result
@@ -931,6 +971,10 @@ registers:
   - V7-CONFLICT-RESULT9
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0011-vision_piece_id
   source_profile: V7-WORKTREE
   variable_name: vision_piece_id
@@ -995,6 +1039,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0012-vision_pass_mask
   source_profile: V7-WORKTREE
   variable_name: vision_pass_mask
@@ -1071,6 +1119,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0013-vision_total
   source_profile: V7-WORKTREE
   variable_name: vision_total
@@ -1135,6 +1187,10 @@ registers:
   - V7-CONFLICT-COUNTER
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0014-vision_confidence
   source_profile: V7-WORKTREE
   variable_name: vision_confidence
@@ -1198,6 +1254,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0015-vision_heartbeat
   source_profile: V7-WORKTREE
   variable_name: vision_heartbeat
@@ -1261,6 +1321,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0100-test_echo
   source_profile: V7-WORKTREE
   variable_name: test_echo
@@ -1326,6 +1390,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0101-robot_heartbeat
   source_profile: V7-WORKTREE
   variable_name: robot_heartbeat
@@ -1391,6 +1459,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0102-accepted_id
   source_profile: V7-WORKTREE
   variable_name: accepted_id
@@ -1457,6 +1529,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0103-completed_id
   source_profile: V7-WORKTREE
   variable_name: completed_id
@@ -1523,6 +1599,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0104-execution_state
   source_profile: V7-WORKTREE
   variable_name: execution_state
@@ -1588,6 +1668,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0105-error_code
   source_profile: V7-WORKTREE
   variable_name: error_code
@@ -1654,6 +1738,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0106-reserved_106
   source_profile: V7-WORKTREE
   variable_name: reserved_106
@@ -1720,6 +1808,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0107-result
   source_profile: V7-WORKTREE
   variable_name: result
@@ -1786,6 +1878,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0108-vision_request_id
   source_profile: V7-WORKTREE
   variable_name: vision_request_id
@@ -1853,6 +1949,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0109-reserved_109
   source_profile: V7-WORKTREE
   variable_name: reserved_109
@@ -1921,6 +2021,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: PARTIEL
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0110-reserved_110
   source_profile: V7-WORKTREE
   variable_name: reserved_110
@@ -1989,6 +2093,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: PARTIEL
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0111-vision_reserved
   source_profile: V7-WORKTREE
   variable_name: vision_reserved
@@ -2055,6 +2163,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0016-counter_total
   source_profile: V7-WORKTREE
   variable_name: counter_total
@@ -2127,6 +2239,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 32
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0018-counter_ok
   source_profile: V7-WORKTREE
   variable_name: counter_ok
@@ -2199,6 +2315,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 32
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HR-0020-counter_nok
   source_profile: V7-WORKTREE
   variable_name: counter_nok
@@ -2271,6 +2391,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 32
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-TEST-REMAP-request
   source_profile: V7-WORKTREE
   variable_name: vision_request_id
@@ -2327,6 +2451,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-TEST-REMAP-status
   source_profile: V7-WORKTREE
   variable_name: vision_state
@@ -2381,6 +2509,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-TEST-REMAP-result
   source_profile: V7-WORKTREE
   variable_name: vision_result
@@ -2435,6 +2567,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-TEST-REMAP-counter_total
   source_profile: V7-WORKTREE
   variable_name: counter_total
@@ -2489,6 +2625,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 32
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-TEST-REMAP-counter_ok
   source_profile: V7-WORKTREE
   variable_name: counter_ok
@@ -2543,6 +2683,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 32
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-TEST-REMAP-counter_nok
   source_profile: V7-WORKTREE
   variable_name: counter_nok
@@ -2597,6 +2741,10 @@ registers:
     pas une conformité mesurée. Voir protocole.
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 32
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HISTORICAL-DOC-legacy_vision_request_id
   source_profile: V7-WORKTREE
   variable_name: legacy_vision_request_id
@@ -2661,6 +2809,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: DIVERGENCE_NON_RESOLUE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HISTORICAL-DOC-legacy_requested_phase
   source_profile: V7-WORKTREE
   variable_name: legacy_requested_phase
@@ -2724,6 +2876,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: DIVERGENCE_NON_RESOLUE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HISTORICAL-DOC-legacy_requested_piece
   source_profile: V7-WORKTREE
   variable_name: legacy_requested_piece
@@ -2788,6 +2944,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: DIVERGENCE_NON_RESOLUE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HISTORICAL-DOC-legacy_vision_result_with_error9
   source_profile: V7-WORKTREE
   variable_name: legacy_vision_result_with_error9
@@ -2852,6 +3012,10 @@ registers:
   - V7-CONFLICT-RESULT9
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: DIVERGENCE_NON_RESOLUE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V7-HISTORICAL-DOC-legacy_count_on_before_request
   source_profile: V7-WORKTREE
   variable_name: legacy_count_on_before_request
@@ -2916,6 +3080,10 @@ registers:
   - V7-CONFLICT-COUNTER
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: DIVERGENCE_NON_RESOLUE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-000
   source_profile: V8-NATIVE
   variable_name: signature
@@ -2970,6 +3138,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-001
   source_profile: V8-NATIVE
   variable_name: version
@@ -3024,6 +3196,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-002
   source_profile: V8-NATIVE
   variable_name: test_mode
@@ -3078,6 +3254,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-003
   source_profile: V8-NATIVE
   variable_name: heartbeat_server
@@ -3135,6 +3315,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-004
   source_profile: V8-NATIVE
   variable_name: request_id_legacy
@@ -3189,6 +3373,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-005
   source_profile: V8-NATIVE
   variable_name: command_legacy
@@ -3243,6 +3431,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-006
   source_profile: V8-NATIVE
   variable_name: reserved_6
@@ -3297,6 +3489,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-007
   source_profile: V8-NATIVE
   variable_name: test_value
@@ -3351,6 +3547,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-008
   source_profile: V8-NATIVE
   variable_name: camera_status
@@ -3411,6 +3611,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-009
   source_profile: V8-NATIVE
   variable_name: camera_phase
@@ -3469,6 +3673,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-010
   source_profile: V8-NATIVE
   variable_name: camera_result
@@ -3534,6 +3742,10 @@ registers:
   - V7-CONFLICT-RESULT9
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-011
   source_profile: V8-NATIVE
   variable_name: piece_number_low
@@ -3591,6 +3803,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-012
   source_profile: V8-NATIVE
   variable_name: pass_mask
@@ -3651,6 +3867,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-013
   source_profile: V8-NATIVE
   variable_name: total_low_compat
@@ -3710,6 +3930,10 @@ registers:
   - V7-CONFLICT-COUNTER
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-014
   source_profile: V8-NATIVE
   variable_name: confidence_legacy
@@ -3764,6 +3988,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-015
   source_profile: V8-NATIVE
   variable_name: vision_heartbeat
@@ -3821,6 +4049,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-016
   source_profile: V8-NATIVE
   variable_name: counter_total_high
@@ -3878,6 +4110,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-017
   source_profile: V8-NATIVE
   variable_name: counter_total_low
@@ -3935,6 +4171,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-018
   source_profile: V8-NATIVE
   variable_name: counter_ok_high
@@ -3992,6 +4232,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-019
   source_profile: V8-NATIVE
   variable_name: counter_ok_low
@@ -4049,6 +4293,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-020
   source_profile: V8-NATIVE
   variable_name: counter_nok_high
@@ -4106,6 +4354,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-021
   source_profile: V8-NATIVE
   variable_name: counter_nok_low
@@ -4163,6 +4415,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-100
   source_profile: V8-NATIVE
   variable_name: test_echo
@@ -4223,6 +4479,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-101
   source_profile: V8-NATIVE
   variable_name: robot_heartbeat
@@ -4291,6 +4551,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-102
   source_profile: V8-NATIVE
   variable_name: accepted_id_legacy
@@ -4351,6 +4615,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-103
   source_profile: V8-NATIVE
   variable_name: completed_id_legacy
@@ -4411,6 +4679,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-104
   source_profile: V8-NATIVE
   variable_name: execution_state_legacy
@@ -4471,6 +4743,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-105
   source_profile: V8-NATIVE
   variable_name: error_code_legacy
@@ -4531,6 +4807,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-106
   source_profile: V8-NATIVE
   variable_name: reserved_106
@@ -4591,6 +4871,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-107
   source_profile: V8-NATIVE
   variable_name: result_legacy
@@ -4651,6 +4935,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-108
   source_profile: V8-NATIVE
   variable_name: camera_request
@@ -4723,6 +5011,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-109
   source_profile: V8-NATIVE
   variable_name: reserved_109
@@ -4785,6 +5077,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-110
   source_profile: V8-NATIVE
   variable_name: reserved_110
@@ -4847,6 +5143,10 @@ registers:
   - V7-CONFLICT-108-109-110
   commissioning_status: BLOQUE_PAR_DIVERGENCE
   implementation_maturity: IMPLEMENTE_NON_VALIDE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 - functional_id: V8N-HR-111
   source_profile: V8-NATIVE
   variable_name: reserved_111
@@ -4907,6 +5207,10 @@ registers:
   validation_scope: CODE_OR_DOCUMENT_ONLY_NOT_MACHINE_ACCEPTANCE
   unresolved_divergence_refs: []
   commissioning_status: NON_VALIDE_SUR_MACHINE
+  bit_width: 16
+  signed: false
+  engineering_unit: null
+  scale: null
 archived_native_variants:
 - id: archived-tracked-native
   shared_wire_addresses:

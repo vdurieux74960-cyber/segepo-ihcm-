@@ -24,7 +24,7 @@ Ces contrôles de contenu ne sont pas une preuve d’absence universelle de secr
 
 ## Revue indépendante Codex
 
-Un agent Codex distinct de l’extraction examine les adresses, valeurs, références, divergences et limites. ECC n’étant pas disponible, cette revue n’est pas présentée comme une revue ECC ou une exécution Cloud.
+Un agent Codex distinct de l’extraction examine les adresses, valeurs, références, divergences et limites. Les fiches adaptées ECC de la fondation 000 ont été lues manuellement en consolidation ; la revue indépendante est faite par un agent Codex et ne vaut pas exécution Cloud ou invocation du plugin ECC.
 
 La première revue a demandé : blocage explicite des fiches de registre concernées, représentation non ambiguë des plages UINT16, qualification des E/S HTTP versus capteurs, et correction d’une formulation pouvant confondre indices HTTP et registres Modbus. Ces remarques ont été prises en compte. Le [compte rendu final](11-REVUE-INDEPENDANTE.md) est joint. Statut : PASSED_DOCUMENTARY_SCOPE_WITH_EXTERNAL_BLOCKERS. Les corrections documentaires demandées ont été appliquées ; les blocages externes et industriels restent ouverts.
 
@@ -40,11 +40,23 @@ La mission présente utilise lecture statique, métadonnées Git, compilation de
 |---|---|---|
 | Ancien GitHub | 404 avec le compte connecté | Accorder un accès lecture à l’ancien dépôt ; vérifier branches/tags/releases distants |
 | Cloud | Environnement destination ready mais runnable=false ; ancien dépôt non attaché | Rendre l’environnement exécutable et y attacher les deux dépôts |
-| ECC | Compétences absentes du catalogue/emplacements vérifiés | Fournir des compétences validées si leur usage reste obligatoire ; ne pas prétendre les avoir exécutées |
-| AGENTS / mission 000 | Absents du dépôt destination au commit initial | Fournir les consignes/documents attendus et réconcilier la structure sans doublons |
+| ECC | Cinq adaptations retrouvées sur la fondation 000 ; trois lues manuellement ; plugin absent | Vérifier découverte et invocation dans une nouvelle tâche Cloud selon docs/ECC.md |
+| Fondation 000 | Présente uniquement sur branche séparée 3b684148, PR nº 1 non fusionnée | PR 001 empilée sur cette fondation ; aucune approbation humaine ni fusion supposée |
 | Production réelle | Non inspectée par interdiction | Faire fournir un relevé de release/configuration/programme robot dans une mission distincte autorisée |
 | Cartes divergentes | Variantes code/documentation/exports non résolues | Valider chaque fonction et registre avec preuve machine ; ne pas choisir la plus récente |
 
 ## Critère de passage à la mission suivante
 
 L’existence d’une pull request documentaire ne vaut pas validation du patrimoine pour l’exploitation. Une reconstruction doit partir de contrats explicitement acceptés, conserver les inconnues et ne transformer aucun champ null, signal absent, contrôle désactivé ou absence de réponse en conformité.
+
+## Raccordement à la fondation 000
+
+Les cinq fiches et documents de gouvernance sont conservés depuis 3b684148. Les adaptations change-impact, security-review et verification-loop sont appliquées manuellement à la consolidation, sans plugin ni validation Cloud implicite. La validation 000 à inventaire strict de 17 fichiers reste historique ; les contrôles 001 vérifient l’ensemble enrichi et ses inconnues, en Python normal et optimisé. Les responsabilités de mission sont consignées dans la PR.
+
+### Correspondance des compétences et responsabilités
+
+Coordination/architecture : coordinateur Codex, fiche change-impact en lecture manuelle. Automatisme V7 : agent audit_industrial ; natif/vision/E/S simulées : agent audit_vision_ui ; fonctions/données/sécurité : agent audit_security_deploy. Revue indépendante : agent review_mission001, distinct des auteurs. Les fiches security-review et verification-loop sont appliquées à la consolidation et à ses contrôles. Les cinq fiches restent byte-identiques à la fondation 000 ; origine/licence traçables dans docs/ECC.md, sans nouvelle validation de la distribution amont ni installation du plugin. Les autres fiches ne sont pas déclarées invoquées.
+
+### Contrôles défensifs du validateur public
+
+Le bloc public de docs/VALIDATION.md a réussi deux exécutions nominales (Python normal et optimisé). Huit cas invalides ont chacun été rejetés dans les deux modes : usage opérationnel activé, ID dupliqué, preuve absente, divergence non bloquée, maturité confirmée sans preuve, adresse Modbus affectée à une E/S non prouvée, séquence manquante et document altéré. Soit 16 rejets attendus, sans lancer l’application ni toucher un équipement. Résultats : documentary-guard-tests.json. Ces contrôles documentaires sont distincts des 83 tests applicatifs antérieurs.

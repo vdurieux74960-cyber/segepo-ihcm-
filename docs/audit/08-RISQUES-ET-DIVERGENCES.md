@@ -21,7 +21,7 @@
 | R-15 | Contexte métier et abandons partiellement tracés | Réconciliation après coupure et migration incomplètes | Historique transactionnel de transitions et contexte figé |
 | R-16 | Sauvegarde liée à clé locale, restauration interrompue non reprise | Archive inexploitable sur poste neuf ou station indisponible | Séquestre clé et restauration interrompue idempotente |
 | R-17 | V7/V8/archives ont des tables de même nom et des contrats différents | Fusion destructive de modèles/inspections/compteurs | Migration privée par schéma réel et identifiants |
-| R-18 | Pièce de mission tronquée, ECC absent, Cloud non exécutable et ancien GitHub inaccessible | Surévaluer exhaustivité et validation | Lever les accès et consignes manquants avant clôture officielle |
+| R-18 | Pièce de mission tronquée, invocation ECC Cloud non validée, Cloud non exécutable et ancien GitHub inaccessible | Surévaluer exhaustivité et validation | Lever les accès et consignes manquants avant clôture officielle |
 
 ## État des preuves
 

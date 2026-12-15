@@ -1,0 +1,130 @@
+{
+  "nominal_passes": 2,
+  "negative_cases_rejected": 16,
+  "results": [
+    {
+      "mode": "0",
+      "case": "nominal",
+      "expected": "PASS",
+      "exit_code": 0
+    },
+    {
+      "mode": "1",
+      "case": "nominal",
+      "expected": "PASS",
+      "exit_code": 0
+    },
+    {
+      "mode": "0",
+      "case": "operational",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Usage opérationnel interdit"
+    },
+    {
+      "mode": "1",
+      "case": "operational",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Usage opérationnel interdit"
+    },
+    {
+      "mode": "0",
+      "case": "duplicate",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Inventaire registres incorrect"
+    },
+    {
+      "mode": "1",
+      "case": "duplicate",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Inventaire registres incorrect"
+    },
+    {
+      "mode": "0",
+      "case": "evidence",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Preuve/usage incorrect"
+    },
+    {
+      "mode": "1",
+      "case": "evidence",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Preuve/usage incorrect"
+    },
+    {
+      "mode": "0",
+      "case": "divergence",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Divergence non bloquée"
+    },
+    {
+      "mode": "1",
+      "case": "divergence",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Divergence non bloquée"
+    },
+    {
+      "mode": "0",
+      "case": "maturity",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Maturité incorrecte"
+    },
+    {
+      "mode": "1",
+      "case": "maturity",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Maturité incorrecte"
+    },
+    {
+      "mode": "0",
+      "case": "physical_io",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Adresse E/S non prouvée"
+    },
+    {
+      "mode": "1",
+      "case": "physical_io",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Adresse E/S non prouvée"
+    },
+    {
+      "mode": "0",
+      "case": "sequences",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Séquences manquantes"
+    },
+    {
+      "mode": "1",
+      "case": "sequences",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Séquences manquantes"
+    },
+    {
+      "mode": "0",
+      "case": "tamper",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Empreinte invalide: README.md"
+    },
+    {
+      "mode": "1",
+      "case": "tamper",
+      "expected": "REJECTED",
+      "exit_code": 1,
+      "message": "Empreinte invalide: README.md"
+    }
+  ]
+}

@@ -13,7 +13,7 @@
 
 Périmètre : copie locale `V7-production`, branche `developpement`, HEAD `ec7c6f986519df72ca5b60d9a435d16bfd7faf8b`, plus fichiers non enregistrés dont les SHA256 sont dans `config/modbus.inventory.yaml` (profil V7-WORKTREE), `communication_profiles.V7-WORKTREE` dans le YAML et `modbus-source-variants.json`. `version.json` déclare 7.1.1/build 20261117-7.1.1-compteurs, `source_dirty:true`. Aucune connexion au Pi/robot, aucune validation physique. La version installée demeure **NON_CONFIRMEE**.
 
-Les skills ECC ne sont pas disponibles ici. Le présent examen est une extraction statique locale ; il ne prétend pas avoir exécuté ECC ou Codex Cloud. Les autres références Git et archives sont coalescées par SHA256 dans `modbus-source-variants.json`. Les fichiers racines et les archives ne sont pas sélectionnés comme production par leur date.
+Le présent examen de sources est statique et local. Les adaptations ECC retrouvées sur la fondation 000 ont été lues manuellement pour la consolidation finale ; aucun plugin ECC ni tâche Cloud n’a été exécuté. Les autres références Git et archives sont coalescées par SHA256 dans `modbus-source-variants.json`. Les fichiers racines et les archives ne sont pas sélectionnés comme production par leur date.
 
 ## Sources de référence et divergence bloquante
 

@@ -8,7 +8,7 @@
 | Ancien cache origin/feature/v8-native | 12cad295675d, 617 fichiers | Pointeur distant local ancien ; aucune preuve de synchronisation actuelle |
 | V8 native complète | bb93118e ; ui/Version.js build 20261211.12, canal Développement ; SOURCE_PI.json décrit origine 20261210.4 et code déployé déclaré | Développement local identifiable ; déclaration historique de déploiement, non vérification actuelle |
 | Dossier V9 REFONTE | Même HEAD bb93118e et mêmes fichiers Git que V8 | Copie/worktree de V8, pas une reconstruction nouvelle |
-| Nouveau dépôt indépendant | README seul à 00e353a ; aucune mission 000 retrouvée | Destination documentaire ; aucun logiciel industriel nouveau |
+| Nouveau dépôt indépendant | main : README seul à 00e353a ; fondation 000 sur branche séparée 3b684148, PR nº 1 non fusionnée | Destination documentaire ; aucun logiciel industriel nouveau |
 
 ## État de production
 
