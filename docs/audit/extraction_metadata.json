@@ -1,0 +1,15 @@
+{
+  "extraction_date": "2026-12-15",
+  "method": "Lecture statique AST et compilation DDL dans SQLite mémoire; aucune ouverture de base industrielle, aucune ligne copiée, aucun import applicatif",
+  "features": 81,
+  "static_symbols": 3121,
+  "duplicate_groups": 136,
+  "warnings": [
+    "Les définitions CREATE de base ne sont pas un schéma final migré.",
+    "Les chemins V7/backups/... identifient des copies historiques imbriquées, non des preuves production.",
+    "Les adresses réseau et secrets ne sont pas extraits.",
+    "La version effectivement en production est NON_CONFIRMEE; accès ancien GitHub/Cloud bloqués ; fiches ECC de fondation retrouvées puis lues manuellement en consolidation.",
+    "Pas de connexion Pi/robot; pas de test matériel; tests antérieurs non réexécutés ici.",
+    "V7 contient des modifications suivies et fichiers non suivis préexistants. source_commit indique HEAD du dépôt, pas une garantie que le fichier extrait corresponde au blob de ce commit. Consulter source_worktree_status et source_file_sha256."
+  ]
+}

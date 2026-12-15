@@ -2,7 +2,7 @@
 
 Pour chaque évolution, consigner dans la PR exigence, commit, environnement, commande, résultat attendu et observé, exclusions, responsable et risque résiduel. Exiger une revue indépendante du diff et des preuves puis un accord humain. Distinguer Cloud, simulateur et cible de développement.
 
-## Contrôle reproductible de la fondation 000
+## Contrôle historique de la fondation 000 (17 fichiers uniquement)
 
 Exécuter depuis la racine propre de la branche de fondation avec Bash, Python 3 et PyYAML. Les vérifications restent actives avec Python optimisé. Si le commit initial manque, Git compare tout le contenu de HEAD à un arbre vide. Ce contrôle des espaces couvre alors toutes les lignes du projet. Il ne reconstitue pas le diff historique.
 
@@ -49,3 +49,46 @@ Le contrôle des motifs sensibles est partiel. Compléter par lecture du diff et
 ## Revue indépendante de la mission 000.2
 
 Un second agent a relu les 17 fichiers de acc519f et recommandé de différer la fusion. Il a constaté que Python optimisé supprimait huit assertions et que le contrôle Git exigeait la présence de la base. La mission 000.3 traite ces deux constats. La preuve d’invocation dans une nouvelle tâche Cloud reste à fournir selon ECC.md. Cette revue porte sur le commit initial. L’approbation humaine reste requise.
+
+## Validation documentaire de mission 001
+
+Le bloc 000 précédent s’applique uniquement à son commit de fondation : son ensemble exact de 17 fichiers n’est pas l’inventaire attendu après 001. Pour 001, vérifier les fichiers de docs/audit/delivery-manifest.sha256.json, les champs/IDs du YAML, les références source, les 81 fiches, les 80 E/S, les 16 séquences, liens et absence de données sensibles. Le compte rendu, l’environnement, les résultats et les limites sont dans [10-VALIDATION](audit/10-VALIDATION.md) et [11-REVUE-INDEPENDANTE](audit/11-REVUE-INDEPENDANTE.md). Les contrôles 001 restent actifs en Python optimisé ; zéro test applicatif ou matériel n’est prétendu exécuté.
+
+### Contrôle public minimal reproductible de 001
+
+Depuis une copie propre de la branche 001, avec Python et PyYAML, exécuter ce bloc puis le même bloc sous PYTHONOPTIMIZE=1. Il ne contacte aucun équipement et ne charge aucune application. Il vérifie la livraison documentaire publiée ; les empreintes des anciens fichiers demandent séparément les sources privées autorisées.
+
+```bash
+python - <<'PYDOC'
+import csv, hashlib, json
+from pathlib import Path
+import yaml
+
+def verifier(ok, message):
+    if not ok:
+        raise SystemExit(message)
+
+root = Path('.')
+manifest = json.loads((root/'docs/audit/delivery-manifest.sha256.json').read_text())['sha256']
+for name, digest in manifest.items():
+    p = root/name
+    verifier(p.is_file() and not p.is_symlink(), 'Fichier manquant ou lien: '+name)
+    verifier(hashlib.sha256(p.read_bytes()).hexdigest() == digest, 'Empreinte invalide: '+name)
+x = yaml.safe_load((root/'config/modbus.inventory.yaml').read_text())
+verifier(x['documentary_only'] and not x['operational_configuration'], 'Usage opérationnel interdit')
+regs = x['registers']
+verifier(len(regs) == 76 and len({r['functional_id'] for r in regs}) == 76, 'Inventaire registres incorrect')
+for r in regs:
+    verifier(r['sources'] and not r['operational_use_authorized'], 'Preuve/usage incorrect')
+    if r['unresolved_divergence_refs']:
+        verifier(r['validation_status'] == 'DIVERGENCE_NON_RESOLUE', 'Divergence non bloquée')
+with (root/'docs/audit/03-MATRICE-FONCTIONNELLE.csv').open(encoding='utf-8-sig', newline='') as f:
+    features = list(csv.DictReader(f))
+verifier(len(features) == 81 and not any(r['maturity'] == 'OPERATIONNEL_CONFIRME' for r in features), 'Maturité incorrecte')
+with (root/'docs/audit/05-ENTREES-SORTIES.csv').open(encoding='utf-8-sig', newline='') as f:
+    signals = list(csv.DictReader(f))
+verifier(len(signals) == 80 and not any(r['raw_modbus_address'] for r in signals), 'Adresse E/S non prouvée')
+verifier((root/'docs/audit/04-PROTOCOLE-ROBOT-VISION.md').read_text().count('```mermaid') == 16, 'Séquences manquantes')
+print('Contrôles documentaires 001 réussis ; aucune validation industrielle')
+PYDOC
+```
