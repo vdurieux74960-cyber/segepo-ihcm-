@@ -1,0 +1,351 @@
+{
+  "branch": "feature/v8-native",
+  "commit": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+  "working_tree_status": "",
+  "files": [
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/robot/registers.py",
+      "sha256": "12bbb0a90db87756ff03ddbef1c4ba235d3410b054f18d0443466d5adeee51cf",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/robot/modbus.py",
+      "sha256": "b7c9a8d45d743ba70f93478a2e3b1b2a8ab8037cbf4833eef2473516a5ef267d",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/core/industrial.py",
+      "sha256": "79fc78a62081cbf27fe67754680d86cb547e9544afc2295f37da1b4656893d27",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/core/server.py",
+      "sha256": "daf1fb1bd932677c006ee19416d1bd2d2479ad2d28f27ef3dcf51ae73568b4f7",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/simulation/elfin.py",
+      "sha256": "07fe0444bd363de906861ef1cb094a89cfe208b5e5cf4f37bf96fa9d130551ea",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/database/industrial.py",
+      "sha256": "c966efdacfa50c806ee455ab9c4881e0cf7b9a390a52c211fd01b56183d3dabe",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/ui/BenchIO.py",
+      "sha256": "8c6ebee2ad5c493a811ad3c8ae60590862f6a745579763c88a63382d423da9fa",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/ui/BenchIO.qml",
+      "sha256": "7e36232ddf257a9e9d2da1d48a3138a32003aa67a9ae9fe6b9486fa06ed51a3a",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "active-native",
+      "file": "V8-NATIVE/SEGEPO_NATIVE/app/__main__.py",
+      "sha256": "e1664671daef99db36c064b409035a725cf157a63052b9afc6bad1ea72d0c255",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/robot/registers.py",
+      "sha256": "12bbb0a90db87756ff03ddbef1c4ba235d3410b054f18d0443466d5adeee51cf",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/robot/modbus.py",
+      "sha256": "5defa84ba0dca3a5df0d1dea8e5db125c5709998698e987a41072cdd89c6e210",
+      "same_as_active": false,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/core/industrial.py",
+      "sha256": "92d5d6508da3e1cff37f2095fd384cf1602a367d45012a7ce1bc9951b5776cd2",
+      "same_as_active": false,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/core/server.py",
+      "sha256": "10b0bfc26dcd6a8243971e4b6cb64a12d77cb1699745be09ca560fda7ff60c95",
+      "same_as_active": false,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/simulation/elfin.py",
+      "sha256": "07fe0444bd363de906861ef1cb094a89cfe208b5e5cf4f37bf96fa9d130551ea",
+      "same_as_active": true,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/database/industrial.py",
+      "sha256": "15bb72487c950b992ab4ab07c8e64b080367c9aaaca4b6fbad9ce5ba6e18fc58",
+      "same_as_active": false,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/MODBUS_MAPPING.md",
+      "sha256": "2594f6a76dff900c30ae231ca00c72bdd00f5ab27894cbb12e88e145239a92e3",
+      "same_as_active": false,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-tracked-native",
+      "file": "V8-NATIVE/Archives-versionnees/etat-avant-base-pi-6e402290/SEGEPO_NATIVE/app/__main__.py",
+      "sha256": "ced6e7705aae22f0589de39e7354b60a74a93ab2f57307852992abe9a03f8c6d",
+      "same_as_active": false,
+      "tracked_in_source_repository": true,
+      "commit_provenance": "Tracked at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/robot/registers.py",
+      "sha256": "12bbb0a90db87756ff03ddbef1c4ba235d3410b054f18d0443466d5adeee51cf",
+      "same_as_active": true,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/robot/modbus.py",
+      "sha256": "5defa84ba0dca3a5df0d1dea8e5db125c5709998698e987a41072cdd89c6e210",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/core/industrial.py",
+      "sha256": "92d5d6508da3e1cff37f2095fd384cf1602a367d45012a7ce1bc9951b5776cd2",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/core/server.py",
+      "sha256": "10b0bfc26dcd6a8243971e4b6cb64a12d77cb1699745be09ca560fda7ff60c95",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/simulation/elfin.py",
+      "sha256": "07fe0444bd363de906861ef1cb094a89cfe208b5e5cf4f37bf96fa9d130551ea",
+      "same_as_active": true,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/database/industrial.py",
+      "sha256": "15bb72487c950b992ab4ab07c8e64b080367c9aaaca4b6fbad9ce5ba6e18fc58",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/MODBUS_MAPPING.md",
+      "sha256": "2594f6a76dff900c30ae231ca00c72bdd00f5ab27894cbb12e88e145239a92e3",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-socle",
+      "file": "V8-NATIVE/Archives-locales/socle-cpu-6e402290/app/__main__.py",
+      "sha256": "ced6e7705aae22f0589de39e7354b60a74a93ab2f57307852992abe9a03f8c6d",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/robot/registers.py",
+      "sha256": "12bbb0a90db87756ff03ddbef1c4ba235d3410b054f18d0443466d5adeee51cf",
+      "same_as_active": true,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/robot/modbus.py",
+      "sha256": "b71695131fffb71181bb8c68969363d7b5dd6116db9b402464668012dff5dc9e",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/core/industrial.py",
+      "sha256": "fb0f49f500eaf5a8eea7a07431ad6648a78523474941f7b5d9ea09ee0cf8a9cf",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/core/server.py",
+      "sha256": "8c242f3ccc9d548f17a02cdb03c56cf77db599cd7f010e3e038da92cfd1c1536",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/simulation/elfin.py",
+      "sha256": "07fe0444bd363de906861ef1cb094a89cfe208b5e5cf4f37bf96fa9d130551ea",
+      "same_as_active": true,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/database/industrial.py",
+      "sha256": "ab3d2d2c56a69a5e4f164b12631769057d68d3d78f5a20bd33a7a91acd9ec69e",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/ui/BenchIO.py",
+      "sha256": "6e20eb2f1a6874292ea4536e4fc98cfc0b2f3316d495b3ebfbbcd1199e55e168",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/ui/BenchIO.qml",
+      "sha256": "7e36232ddf257a9e9d2da1d48a3138a32003aa67a9ae9fe6b9486fa06ed51a3a",
+      "same_as_active": true,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "archived-local-mac",
+      "file": "V8-NATIVE/Archives-locales/variante-mac-precedente/app/__main__.py",
+      "sha256": "c577cf47aa1b008dd54f6e373477a19a1e33191e378e1cc74d9a95d94e5343b3",
+      "same_as_active": false,
+      "tracked_in_source_repository": false,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/robot/registers.py",
+      "sha256": "12bbb0a90db87756ff03ddbef1c4ba235d3410b054f18d0443466d5adeee51cf",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/robot/modbus.py",
+      "sha256": "b7c9a8d45d743ba70f93478a2e3b1b2a8ab8037cbf4833eef2473516a5ef267d",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/core/industrial.py",
+      "sha256": "79fc78a62081cbf27fe67754680d86cb547e9544afc2295f37da1b4656893d27",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/core/server.py",
+      "sha256": "daf1fb1bd932677c006ee19416d1bd2d2479ad2d28f27ef3dcf51ae73568b4f7",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/simulation/elfin.py",
+      "sha256": "07fe0444bd363de906861ef1cb094a89cfe208b5e5cf4f37bf96fa9d130551ea",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/database/industrial.py",
+      "sha256": "c966efdacfa50c806ee455ab9c4881e0cf7b9a390a52c211fd01b56183d3dabe",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/ui/BenchIO.py",
+      "sha256": "8c6ebee2ad5c493a811ad3c8ae60590862f6a745579763c88a63382d423da9fa",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/ui/BenchIO.qml",
+      "sha256": "7e36232ddf257a9e9d2da1d48a3138a32003aa67a9ae9fe6b9486fa06ed51a3a",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    },
+    {
+      "variant": "duplicate-old-source",
+      "file": "V8-REFONTE-COPY/SEGEPO_NATIVE/app/__main__.py",
+      "sha256": "e1664671daef99db36c064b409035a725cf157a63052b9afc6bad1ea72d0c255",
+      "same_as_active": true,
+      "tracked_in_source_repository": null,
+      "commit_provenance": "SHA256 local bytes; do not assume archived ignored bytes are at containerHEAD"
+    }
+  ]
+}

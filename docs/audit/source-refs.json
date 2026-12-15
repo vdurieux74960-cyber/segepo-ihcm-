@@ -1,0 +1,79 @@
+[
+  {
+    "ref": "refs/heads/FRIST",
+    "object": "fc87877d7f325ecefeace91fd6a97ca599666727",
+    "commit": "fc87877d7f325ecefeace91fd6a97ca599666727",
+    "tree": "b909340d65f11913754eb5bb6e72a5953972ee48",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/heads/SEGEPO-IHM-V9-REFONTE-",
+    "object": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+    "commit": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+    "tree": "024442013faa854ee16cfa8c2e2d516ad9f09686",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/heads/developpement",
+    "object": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "tree": "91be26af7019809d4ef8ccddcd422d8880c5ce5d",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/heads/feature/v8-native",
+    "object": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+    "commit": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+    "tree": "024442013faa854ee16cfa8c2e2d516ad9f09686",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/heads/local/alpha2-industrial",
+    "object": "5ea5db80d23b2672a601226d9d8eb158c585455f",
+    "commit": "5ea5db80d23b2672a601226d9d8eb158c585455f",
+    "tree": "64c95250ebdbe89852c28d931c81b9976b37af6d",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/heads/sauvegarde/historique-avant-publication-20261110",
+    "object": "e5f3d73a62b9fc8dcdfb604fdea2dd176d945e53",
+    "commit": "e5f3d73a62b9fc8dcdfb604fdea2dd176d945e53",
+    "tree": "a56e76bdf606dfcd6b833f666fd51fe91eddf322",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/remotes/origin/HEAD",
+    "object": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "tree": "91be26af7019809d4ef8ccddcd422d8880c5ce5d",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/remotes/origin/developpement",
+    "object": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "tree": "91be26af7019809d4ef8ccddcd422d8880c5ce5d",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/remotes/origin/feature/v8-native",
+    "object": "12cad295675d914a87561801b18644d181396371",
+    "commit": "12cad295675d914a87561801b18644d181396371",
+    "tree": "9adbc7d9c54608c52eaa3746c0b5b6d545a51e56",
+    "type": "commit"
+  },
+  {
+    "ref": "refs/tags/reference/v7.1.1-local-20261127",
+    "object": "8546f253cbdc72bb34a45d058571258c810c53ea",
+    "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+    "tree": "91be26af7019809d4ef8ccddcd422d8880c5ce5d",
+    "type": "tag"
+  },
+  {
+    "ref": "refs/tags/v8.0.0-alpha.1",
+    "object": "95e73859f3269f57874b4f4d839a46b5e7e0236a",
+    "commit": "5ea5db80d23b2672a601226d9d8eb158c585455f",
+    "tree": "64c95250ebdbe89852c28d931c81b9976b37af6d",
+    "type": "tag"
+  }
+]

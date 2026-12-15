@@ -1,0 +1,32 @@
+{
+  "12cad295675d914a87561801b18644d181396371": {
+    "files": 617,
+    "vendor_or_generated": 0,
+    "nonvendor": 617
+  },
+  "5ea5db80d23b2672a601226d9d8eb158c585455f": {
+    "files": 588,
+    "vendor_or_generated": 0,
+    "nonvendor": 588
+  },
+  "bb93118efff2a81fde50f25d8ea744bf5b6d0565": {
+    "files": 754,
+    "vendor_or_generated": 0,
+    "nonvendor": 754
+  },
+  "e5f3d73a62b9fc8dcdfb604fdea2dd176d945e53": {
+    "files": 20902,
+    "vendor_or_generated": 19518,
+    "nonvendor": 1384
+  },
+  "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b": {
+    "files": 538,
+    "vendor_or_generated": 0,
+    "nonvendor": 538
+  },
+  "fc87877d7f325ecefeace91fd6a97ca599666727": {
+    "files": 20901,
+    "vendor_or_generated": 19518,
+    "nonvendor": 1383
+  }
+}

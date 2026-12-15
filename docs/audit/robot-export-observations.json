@@ -1,0 +1,4562 @@
+[
+  {
+    "file": "test_yolo_modifie.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1539,
+            "line_end": 1539,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1544,
+            "line_end": 1544,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1550,
+            "line_end": 1550,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1556,
+            "line_end": 1556,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1562,
+            "line_end": 1562,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1568,
+            "line_end": 1568,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1574,
+            "line_end": 1574,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1580,
+            "line_end": 1580,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1596,
+            "line_end": 1596,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1601,
+            "line_end": 1601,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1607,
+            "line_end": 1607,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1613,
+            "line_end": 1613,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1619,
+            "line_end": 1619,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1625,
+            "line_end": 1625,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1631,
+            "line_end": 1631,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1637,
+            "line_end": 1637,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "DCY100000000000000000000000000001",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1653,
+            "line_end": 1653,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "DCY100000000000000000000000000002",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1659,
+            "line_end": 1659,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "DCY100000000000000000000000000003",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1665,
+            "line_end": 1665,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "DCY100000000000000000000000000004",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1671,
+            "line_end": 1671,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "DCY100000000000000000000000000005",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1677,
+            "line_end": 1677,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "DCY100000000000000000000000000006",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1683,
+            "line_end": 1683,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "DCY100000000000000000000000000007",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1689,
+            "line_end": 1689,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "DCY100000000000000000000000000008",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1695,
+            "line_end": 1695,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "DCY200000000000000000000000000001",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1710,
+            "line_end": 1710,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "DCY200000000000000000000000000002",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1716,
+            "line_end": 1716,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "DCY200000000000000000000000000003",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1722,
+            "line_end": 1722,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "DCY200000000000000000000000000004",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "test_yolo_modifie.json",
+            "line": 1728,
+            "line_end": 1728,
+            "content_sha256": "43cd1bf1554169f5345fff96c188078f181dde9c2368f02fb334de8016b21545",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "IMPLEMENTE_NON_VALIDE",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "20260922_B_DCY_IHM.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 4999,
+            "line_end": 4999,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5004,
+            "line_end": 5004,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5010,
+            "line_end": 5010,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5016,
+            "line_end": 5016,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5022,
+            "line_end": 5022,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5028,
+            "line_end": 5028,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5034,
+            "line_end": 5034,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5040,
+            "line_end": 5040,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5056,
+            "line_end": 5056,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5061,
+            "line_end": 5061,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5067,
+            "line_end": 5067,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5073,
+            "line_end": 5073,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5079,
+            "line_end": 5079,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5085,
+            "line_end": 5085,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5091,
+            "line_end": 5091,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5097,
+            "line_end": 5097,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "DCY100000000000000000000000000001",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5113,
+            "line_end": 5113,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "DCY100000000000000000000000000002",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5119,
+            "line_end": 5119,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "DCY100000000000000000000000000003",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5125,
+            "line_end": 5125,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "DCY100000000000000000000000000004",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5131,
+            "line_end": 5131,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "DCY100000000000000000000000000005",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5137,
+            "line_end": 5137,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "DCY100000000000000000000000000006",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5143,
+            "line_end": 5143,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "DCY100000000000000000000000000007",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5149,
+            "line_end": 5149,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "DCY100000000000000000000000000008",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5155,
+            "line_end": 5155,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "DCY200000000000000000000000000001",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5170,
+            "line_end": 5170,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "DCY200000000000000000000000000002",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5176,
+            "line_end": 5176,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "DCY200000000000000000000000000003",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5182,
+            "line_end": 5182,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "DCY200000000000000000000000000004",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "20260922_B_DCY_IHM.json",
+            "line": 5188,
+            "line_end": 5188,
+            "content_sha256": "a1fd1c4b703fabaad83e4f9aa3fe88dcb0e3d7b141b6faf0ad73ed3e62f130fb",
+            "uncommitted": false,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "IMPLEMENTE_NON_VALIDE",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "C38D79D5DD6EDDAE7DCED2EB6B115BA2",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "36B32961AF716F071230C48C4A5220D7",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "A8D21F59E8E079443F4862B32F7E2CD9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "6310DA28E0C635B68B70C487508944D8",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "BD855B17749F4B68BB08D78D1A36CA8E",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "6B69BEB45BC415F028629A3C4D23E1F1",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "8B74B608A17465BE5FB59BA345278DB3",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "39420BF20DA8C155A51142503CE8ECCB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "45C049117EC185B1CE6D358D1847FC11",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "22C9148CD21DF7A240DF889A9FC5A1F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "C1E314AEAC1B388DD076B0EB8D4DD2DD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "007542AB919E1EF84A9077EE9D05685F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "IMPLEMENTE_NON_VALIDE",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "C38D79D5DD6EDDAE7DCED2EB6B115BA2",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "36B32961AF716F071230C48C4A5220D7",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "A8D21F59E8E079443F4862B32F7E2CD9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "6310DA28E0C635B68B70C487508944D8",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "BD855B17749F4B68BB08D78D1A36CA8E",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "6B69BEB45BC415F028629A3C4D23E1F1",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "8B74B608A17465BE5FB59BA345278DB3",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "39420BF20DA8C155A51142503CE8ECCB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "45C049117EC185B1CE6D358D1847FC11",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "22C9148CD21DF7A240DF889A9FC5A1F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "C1E314AEAC1B388DD076B0EB8D4DD2DD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "007542AB919E1EF84A9077EE9D05685F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "PARTIEL",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "C38D79D5DD6EDDAE7DCED2EB6B115BA2",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "36B32961AF716F071230C48C4A5220D7",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "A8D21F59E8E079443F4862B32F7E2CD9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "6310DA28E0C635B68B70C487508944D8",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "BD855B17749F4B68BB08D78D1A36CA8E",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "6B69BEB45BC415F028629A3C4D23E1F1",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "8B74B608A17465BE5FB59BA345278DB3",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "39420BF20DA8C155A51142503CE8ECCB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "45C049117EC185B1CE6D358D1847FC11",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "22C9148CD21DF7A240DF889A9FC5A1F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "C1E314AEAC1B388DD076B0EB8D4DD2DD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "007542AB919E1EF84A9077EE9D05685F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "IMPLEMENTE_NON_VALIDE",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "C38D79D5DD6EDDAE7DCED2EB6B115BA2",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "36B32961AF716F071230C48C4A5220D7",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "A8D21F59E8E079443F4862B32F7E2CD9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "6310DA28E0C635B68B70C487508944D8",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "BD855B17749F4B68BB08D78D1A36CA8E",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "6B69BEB45BC415F028629A3C4D23E1F1",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "8B74B608A17465BE5FB59BA345278DB3",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "39420BF20DA8C155A51142503CE8ECCB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "45C049117EC185B1CE6D358D1847FC11",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "22C9148CD21DF7A240DF889A9FC5A1F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "C1E314AEAC1B388DD076B0EB8D4DD2DD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "007542AB919E1EF84A9077EE9D05685F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "PARTIEL",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "C38D79D5DD6EDDAE7DCED2EB6B115BA2",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "36B32961AF716F071230C48C4A5220D7",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "A8D21F59E8E079443F4862B32F7E2CD9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "6310DA28E0C635B68B70C487508944D8",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "BD855B17749F4B68BB08D78D1A36CA8E",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "6B69BEB45BC415F028629A3C4D23E1F1",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "8B74B608A17465BE5FB59BA345278DB3",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "39420BF20DA8C155A51142503CE8ECCB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "45C049117EC185B1CE6D358D1847FC11",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "22C9148CD21DF7A240DF889A9FC5A1F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "C1E314AEAC1B388DD076B0EB8D4DD2DD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "007542AB919E1EF84A9077EE9D05685F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "PARTIEL",
+    "deployment_confirmed": false
+  },
+  {
+    "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+    "port": 1502,
+    "unit_id": 1,
+    "network_endpoint_ref": "PRIVATE_NETWORK.json",
+    "signals": [
+      {
+        "raw_address": "0",
+        "symbolic_name": "M_1_1",
+        "signal_internal_id": "14784A7CA2E23E2253E009E7D23EE19D",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "1",
+        "symbolic_name": "M_1_2",
+        "signal_internal_id": "FF8DB4674545C45E5650C08901B6FC52",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "2",
+        "symbolic_name": "M_1_3",
+        "signal_internal_id": "B7B2E86CFFCA2AF6611A77C6BBA36450",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "3",
+        "symbolic_name": "M_1_4",
+        "signal_internal_id": "0A8293DE80CC666375A8E8A4FB1561B9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "4",
+        "symbolic_name": "M_1_5",
+        "signal_internal_id": "98A043F057E9EC385DCB41C605F67A2F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "5",
+        "symbolic_name": "M_1_6",
+        "signal_internal_id": "31BE8F28470E367E78EF10970A18AD70",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "6",
+        "symbolic_name": "M_1_7",
+        "signal_internal_id": "2C25C8FEAD10CD71990F6DE005CB90CA",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "7",
+        "symbolic_name": "M_1_8",
+        "signal_internal_id": "F300A2CC3201E01FD1CD886F341933F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "100",
+        "symbolic_name": "M_1_9",
+        "signal_internal_id": "E6298931F65742682D5927C69E7EDD47",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "101",
+        "symbolic_name": "M_1_10",
+        "signal_internal_id": "CD374B8FC83C3A19A3350EF041869362",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "102",
+        "symbolic_name": "M_1_11",
+        "signal_internal_id": "397778FDA6756A8A9D0F42D40F1AA827",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "103",
+        "symbolic_name": "M_1_12",
+        "signal_internal_id": "2149B289B4DD7D6EAB533AD266E201BC",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "104",
+        "symbolic_name": "M_1_13",
+        "signal_internal_id": "1A2FA1E7D51392C0A5C7D28902CE5A8A",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "105",
+        "symbolic_name": "M_1_14",
+        "signal_internal_id": "C7A07AE2FD86A74078811A6B8556D971",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "106",
+        "symbolic_name": "M_1_15",
+        "signal_internal_id": "120E40201A36E75C68B03CEA70B7C9CB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "107",
+        "symbolic_name": "M_1_16",
+        "signal_internal_id": "9F0977D475DA40FA0EF8656C5009B9AD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "8",
+        "symbolic_name": "M_1_17",
+        "signal_internal_id": "C38D79D5DD6EDDAE7DCED2EB6B115BA2",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "9",
+        "symbolic_name": "M_1_18",
+        "signal_internal_id": "36B32961AF716F071230C48C4A5220D7",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "10",
+        "symbolic_name": "M_1_19",
+        "signal_internal_id": "A8D21F59E8E079443F4862B32F7E2CD9",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "11",
+        "symbolic_name": "M_1_20",
+        "signal_internal_id": "6310DA28E0C635B68B70C487508944D8",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "12",
+        "symbolic_name": "M_1_21",
+        "signal_internal_id": "BD855B17749F4B68BB08D78D1A36CA8E",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "13",
+        "symbolic_name": "M_1_22",
+        "signal_internal_id": "6B69BEB45BC415F028629A3C4D23E1F1",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "14",
+        "symbolic_name": "M_1_23",
+        "signal_internal_id": "8B74B608A17465BE5FB59BA345278DB3",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "15",
+        "symbolic_name": "M_1_24",
+        "signal_internal_id": "39420BF20DA8C155A51142503CE8ECCB",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "108",
+        "symbolic_name": "M_1_25",
+        "signal_internal_id": "45C049117EC185B1CE6D358D1847FC11",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "109",
+        "symbolic_name": "M_1_26",
+        "signal_internal_id": "22C9148CD21DF7A240DF889A9FC5A1F6",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "110",
+        "symbolic_name": "M_1_27",
+        "signal_internal_id": "C1E314AEAC1B388DD076B0EB8D4DD2DD",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      },
+      {
+        "raw_address": "111",
+        "symbolic_name": "M_1_28",
+        "signal_internal_id": "007542AB919E1EF84A9077EE9D05685F",
+        "exported_group_funCode": "2",
+        "wire_function_code": "UNRESOLVED_VENDOR_ENUM_NOT_FC02_ASSUMPTION",
+        "sources": [
+          {
+            "version_source": "V7 local worktree, non confirmé déployé",
+            "branch": "developpement",
+            "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+            "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+            "line": 1,
+            "line_end": 1,
+            "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+            "uncommitted": true,
+            "revision_scope": "WORKTREE_SHA256"
+          }
+        ]
+      }
+    ],
+    "validation_status": "IMPLEMENTE_NON_VALIDE",
+    "deployment_confirmed": false
+  }
+]

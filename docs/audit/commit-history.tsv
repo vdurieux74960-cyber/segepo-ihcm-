@@ -1,0 +1,30 @@
+commit	date	subject
+bb93118efff2a81fde50f25d8ea744bf5b6d0565	2026-12-11T13:44:03+01:00	docs: tracer le retour IA annoté déployé
+a1e12f39be388de58bd83f8bd4a0d8846f14b69c	2026-12-11T13:43:30+01:00	feat(vision): afficher les rectangles et scores sur le retour IA
+3ef42273ec488c8ccbcce6c1cb61f31aa96ea185	2026-12-11T11:34:56+01:00	docs: vérifier le flux Full HD à 30 images par seconde
+b81467954f05c5688066376c83994583132a4bcb	2026-12-11T11:33:50+01:00	fix(camera): maintenir 30 images par seconde en Full HD
+fd3f66a54324591151a35ec2abeaf2b151520a55	2026-12-11T11:32:26+01:00	docs: consigner le cadrage complet et sa cadence réelle
+d10a398c1f7059da5d7dbe398eba2a6c7976e762	2026-12-11T11:31:43+01:00	fix(camera): restaurer le champ complet en vidéo Full HD MJPG
+86d5a08ada4f0d426362c805b4b61fcc9c744df7	2026-12-11T11:29:11+01:00	docs: consigner la vidéo continue mesurée sur le Pi
+d1d2f4d48068d4a8a0c777da2efa0c9c8201d1de	2026-12-11T11:28:11+01:00	fix(vision): imposer V4L2 et garder une seule ouverture caméra
+53e221a0f74c55fcb4ac016098031741cd57547b	2026-12-11T11:23:24+01:00	feat(native): afficher la caméra en vidéo continue avec Qt
+7465985b5a02b01288f3b3cc1a28480c61e59856	2026-12-11T11:11:39+01:00	docs(native): consigner l’aperçu caméra stabilisé sur le Pi
+dc1aa7cc54ce88fea620cdc3f10c248acf7048ff	2026-12-11T11:10:48+01:00	fix(native): supprimer le flash entre les images caméra
+c170610b95360688f24923c6a87a8904378b7d0d	2026-12-11T11:05:53+01:00	docs(native): consigner l’aperçu photo activé sur le Pi
+486b93e49c6055aa9c124c6f408eff75374c6498	2026-12-11T11:04:29+01:00	fix(native): afficher la caméra sans dépendre des modèles IA
+ba9f2e31ea42c346943478c99eba523c387198cc	2026-12-11T10:27:26+01:00	docs(native): consigner la correction caméra activée sur le Pi
+7f9d44e198b71f6ee59ab0fdbb89825f4ba42b2a	2026-12-11T10:24:19+01:00	fix(native): contrôler la vraie caméra et choisir les phases de soudure dans l’application complète
+3bc2c7b43810c2a9c996aa791f2bfb5e9d2e5610	2026-12-11T10:10:13+01:00	chore(native): recréer la V8 depuis la version active du Pi et conserver les anciens codes
+6e402290f507661b121fb14d406aa351f777fb44	2026-12-11T10:00:49+01:00	fix(native): respecter le plein écran configuré sur le Pi
+2caed64ab6d4a034e9b87458d2a1a8de08dab25a	2026-12-11T09:59:14+01:00	fix(deploy): fixer les dépendances CPU vérifiées sur le Pi
+12cad295675d914a87561801b18644d181396371	2026-12-11T09:42:01+01:00	feat(native): intégrer la caméra et les contrôles CPU réels
+f1206a676a6c875e6de70f8d57bf17d6a0252b5f	2026-12-11T09:25:18+01:00	feat(native): intégrer le banc V8 et bloquer les OK simulés sur liaison robot
+3154a1c6881d2b2d9a906ffa8b13ecb7605be066	2026-12-11T09:15:46+01:00	docs: actualiser les chemins V7 production et V8 développement
+0da3ae716c0ca7b4e3dcffb76063e0f80631963b	2026-12-11T09:13:22+01:00	docs: clarifier les projets SEGEPO V7 et V8 native
+5ea5db80d23b2672a601226d9d8eb158c585455f	2026-11-30T15:44:37+01:00	SEGEPO Native 8.0.0-alpha.1 — socle vérifié
+ec7c6f986519df72ca5b60d9a435d16bfd7faf8b	2026-11-10T20:57:08+01:00	Initialisation de l’IHM autonome SEGEPO
+e5f3d73a62b9fc8dcdfb604fdea2dd176d945e53	2026-11-10T20:53:09+01:00	Refonte de l’IHM autonome et simplification des écrans
+392ca73c21e37b0b0cce9790637beaa935f44cf1	2026-11-05T20:08:21+01:00	Update application.log
+fc87877d7f325ecefeace91fd6a97ca599666727	2026-11-05T19:49:48+01:00	V7.1 dev
+1efb3fb9764cfaf49acda818c83fa075d3da23cc	2026-11-05T16:21:06+01:00	V7.1
+bb00bf62e5308850ce731eae37f419bf5f84721b	2026-07-12T20:30:54+02:00	test

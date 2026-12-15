@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "documentary_only": true,
+  "register_observations": 76,
+  "register_source_references_verified": 118,
+  "features": 81,
+  "io_signals": 80,
+  "sequence_diagrams": 16,
+  "publication_files_checked": 34,
+  "old_sources": [
+    {
+      "source_id": "V7-WORKTREE",
+      "files_checked": 599,
+      "head": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "unchanged": true
+    },
+    {
+      "source_id": "V8-NATIVE",
+      "files_checked": 754,
+      "head": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+      "unchanged": true
+    },
+    {
+      "source_id": "V8-REFONTE-COPY",
+      "files_checked": 754,
+      "head": "bb93118efff2a81fde50f25d8ea744bf5b6d0565",
+      "unchanged": true
+    }
+  ],
+  "no_code_copied": true,
+  "no_runtime_configuration": true,
+  "no_industrial_network_contact": true,
+  "no_industrial_ip_published": true,
+  "git_remote_old_access": "404_AUTHORIZATION_NOT_CONFIRMED",
+  "cloud_environment": "READY_RUNNABLE_FALSE_OLD_REPOSITORY_NOT_ATTACHED",
+  "ecc": "UNAVAILABLE_NOT_USED",
+  "production": "NON_CONFIRMEE",
+  "independent_review": "PASSED_DOCUMENTARY_SCOPE_WITH_EXTERNAL_BLOCKERS",
+  "mission_closure": "BLOCKED_EXTERNAL_ACCESS_AND_INDUSTRIAL_VALIDATION"
+}

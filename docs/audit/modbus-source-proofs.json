@@ -1,0 +1,5518 @@
+[
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 11,
+      "line_end": 11,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 17,
+      "line_end": 17,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 41,
+      "line_end": 41,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 47,
+      "line_end": 47,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 59,
+      "line_end": 59,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 60,
+      "line_end": 60,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 61,
+      "line_end": 61,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 64,
+      "line_end": 64,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 74,
+      "line_end": 74,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 80,
+      "line_end": 80,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 138,
+      "line_end": 138,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 142,
+      "line_end": 142,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 145,
+      "line_end": 145,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 146,
+      "line_end": 146,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 148,
+      "line_end": 148,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 152,
+      "line_end": 152,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 153,
+      "line_end": 153,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 157,
+      "line_end": 157,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 161,
+      "line_end": 161,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 164,
+      "line_end": 164,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 172,
+      "line_end": 172,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 174,
+      "line_end": 174,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 175,
+      "line_end": 175,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 177,
+      "line_end": 177,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 228,
+      "line_end": 228,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_exchange.py",
+      "line": 255,
+      "line_end": 255,
+      "content_sha256": "c865380dc303f93dd172de8775a307f1675ddd6a08a7790c4252d9c625681978",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_registers.py",
+      "line": 4,
+      "line_end": 4,
+      "content_sha256": "ccf20278e2d5ae1a4659a407e95b4f521895f0e5ec66bc387026a7e7a23117e8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_registers.py",
+      "line": 40,
+      "line_end": 40,
+      "content_sha256": "ccf20278e2d5ae1a4659a407e95b4f521895f0e5ec66bc387026a7e7a23117e8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_registers.py",
+      "line": 41,
+      "line_end": 41,
+      "content_sha256": "ccf20278e2d5ae1a4659a407e95b4f521895f0e5ec66bc387026a7e7a23117e8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_registers.py",
+      "line": 42,
+      "line_end": 42,
+      "content_sha256": "ccf20278e2d5ae1a4659a407e95b4f521895f0e5ec66bc387026a7e7a23117e8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/modbus_registers.py",
+      "line": 46,
+      "line_end": 46,
+      "content_sha256": "ccf20278e2d5ae1a4659a407e95b4f521895f0e5ec66bc387026a7e7a23117e8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol.py",
+      "line": 118,
+      "line_end": 118,
+      "content_sha256": "be04a50a578bcc460dac4a85219e05288cd4b30d29fa1c472351c62f374c421f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol.py",
+      "line": 120,
+      "line_end": 120,
+      "content_sha256": "be04a50a578bcc460dac4a85219e05288cd4b30d29fa1c472351c62f374c421f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 6,
+      "line_end": 6,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 8,
+      "line_end": 8,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 9,
+      "line_end": 9,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 13,
+      "line_end": 13,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 15,
+      "line_end": 15,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 26,
+      "line_end": 26,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 27,
+      "line_end": 27,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 31,
+      "line_end": 31,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 34,
+      "line_end": 34,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "core/camera_protocol_config.py",
+      "line": 42,
+      "line_end": 42,
+      "content_sha256": "946a062cc75f3210569277b54104cf938999af803dccffb3da8f7fe5cff4a6b0",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "api/camera_protocol.py",
+      "line": 3,
+      "line_end": 3,
+      "content_sha256": "301d8dd039ac4f46f848092ad6144433ba152672674cf847fa8c967566f8501b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "api/camera_protocol.py",
+      "line": 14,
+      "line_end": 14,
+      "content_sha256": "301d8dd039ac4f46f848092ad6144433ba152672674cf847fa8c967566f8501b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/CDSA_2_IMPORT_V2_SI_CONFORME_NOK.json",
+      "line": 1,
+      "line_end": 1,
+      "content_sha256": "e7a9da3d3a6fb215dc8d7e845845ba5333ba21bcd60e8547faf98c052b3cb4d5",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 70,
+      "line_end": 70,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 82,
+      "line_end": 82,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 88,
+      "line_end": 88,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 132,
+      "line_end": 132,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 135,
+      "line_end": 135,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 187,
+      "line_end": 187,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer.py",
+      "line": 188,
+      "line_end": 188,
+      "content_sha256": "0b4a2729196c9ebf5a073e55e451eda90ec47ebff641ff2454c8366dfa32b2a1",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/CDSA_2_V4_AVANT_SEUL_A_VALIDER.json",
+      "line": 1,
+      "line_end": 1,
+      "content_sha256": "0e76e0bd08d04e81a83fe493aab970d4a17451734f7d5e080edfccc877bfd8fe",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/CDSA_2_IMPORT_V3_INIT_CONTROLE.json",
+      "line": 1,
+      "line_end": 1,
+      "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/LISEZ-MOI.md",
+      "line": 10,
+      "line_end": 10,
+      "content_sha256": "c6eb80eff1a5ed0513907891f12fb30feb172934e188dc190b3e0dc1bb83f599",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/CDSA_2_controle_avant_A_COMPLETER.json",
+      "line": 1,
+      "line_end": 1,
+      "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/CDSA_2_V5_NOK_EJECTION_CAMERA_A_VALIDER.json",
+      "line": 1,
+      "line_end": 1,
+      "content_sha256": "3edd56be360f0f8ae3fbfba7833f4af346548793caa6051db98fe31bad572c2a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 70,
+      "line_end": 70,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 82,
+      "line_end": 82,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 88,
+      "line_end": 88,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 117,
+      "line_end": 117,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 120,
+      "line_end": 120,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 172,
+      "line_end": 172,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v5.py",
+      "line": 173,
+      "line_end": 173,
+      "content_sha256": "4d95fd3432fb48e97b3e20bd9271b873fd357d76cfabc6a7b9e8158d0127dac0",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/CDSA_2_IMPORT_ROBOT.json",
+      "line": 1,
+      "line_end": 1,
+      "content_sha256": "4886c2404bc6a9fc14eb21be4dd4a2e62fa3b0b97f2911ba857cd9a1f7aeb46d",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 70,
+      "line_end": 70,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 82,
+      "line_end": 82,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 88,
+      "line_end": 88,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 113,
+      "line_end": 113,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 116,
+      "line_end": 116,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 168,
+      "line_end": 168,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "robot/CDSA_2/preparer_v4.py",
+      "line": 169,
+      "line_end": 169,
+      "content_sha256": "7e863849c01025c2165beb621faef7d3a0481ee27d78ac959eddb7f8f794ec8a",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 80,
+      "line_end": 80,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 90,
+      "line_end": 90,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 91,
+      "line_end": 91,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 96,
+      "line_end": 96,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 101,
+      "line_end": 101,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 115,
+      "line_end": 115,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 129,
+      "line_end": 129,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 141,
+      "line_end": 141,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 145,
+      "line_end": 145,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 165,
+      "line_end": 165,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 169,
+      "line_end": 169,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 180,
+      "line_end": 180,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 186,
+      "line_end": 186,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 206,
+      "line_end": 206,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 227,
+      "line_end": 227,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 230,
+      "line_end": 230,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_camera_modbus_guide.py",
+      "line": 231,
+      "line_end": 231,
+      "content_sha256": "26c954ef1739c12b48d7f24a59e5ce29caa36668ee4ec0da23db47a5a4e2ef5f",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 170,
+      "line_end": 170,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 180,
+      "line_end": 180,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 194,
+      "line_end": 194,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 195,
+      "line_end": 195,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 202,
+      "line_end": 202,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 203,
+      "line_end": 203,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 204,
+      "line_end": 204,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 205,
+      "line_end": 205,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 206,
+      "line_end": 206,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 207,
+      "line_end": 207,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 208,
+      "line_end": 208,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 209,
+      "line_end": 209,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 213,
+      "line_end": 213,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 214,
+      "line_end": 214,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 215,
+      "line_end": 215,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 216,
+      "line_end": 216,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 224,
+      "line_end": 224,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 225,
+      "line_end": 225,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 226,
+      "line_end": 226,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 229,
+      "line_end": 229,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 230,
+      "line_end": 230,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 231,
+      "line_end": 231,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 232,
+      "line_end": 232,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 242,
+      "line_end": 242,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 243,
+      "line_end": 243,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 244,
+      "line_end": 244,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 245,
+      "line_end": 245,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 248,
+      "line_end": 248,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 249,
+      "line_end": 249,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 250,
+      "line_end": 250,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 251,
+      "line_end": 251,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 253,
+      "line_end": 253,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 256,
+      "line_end": 256,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 260,
+      "line_end": 260,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 261,
+      "line_end": 261,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 268,
+      "line_end": 268,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/build_modbus_sheet.py",
+      "line": 281,
+      "line_end": 281,
+      "content_sha256": "9e28769db8be3dffc561d447e4660d8cc97b397337bbb48b2a79d7abe91dfd68",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/configure_raspberry_robot_network.sh",
+      "line": 16,
+      "line_end": 16,
+      "content_sha256": "89cef39a45b2c5dc51f2c9a505838ee3dd7754b8f6c04ab2860bb6d968c924cd",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/configure_raspberry_robot_network.sh",
+      "line": 24,
+      "line_end": 24,
+      "content_sha256": "89cef39a45b2c5dc51f2c9a505838ee3dd7754b8f6c04ab2860bb6d968c924cd",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/configure_raspberry_robot_network.sh",
+      "line": 36,
+      "line_end": 36,
+      "content_sha256": "89cef39a45b2c5dc51f2c9a505838ee3dd7754b8f6c04ab2860bb6d968c924cd",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/configure_raspberry_robot_network.sh",
+      "line": 42,
+      "line_end": 42,
+      "content_sha256": "89cef39a45b2c5dc51f2c9a505838ee3dd7754b8f6c04ab2860bb6d968c924cd",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/configure_raspberry_robot_network.sh",
+      "line": 44,
+      "line_end": 44,
+      "content_sha256": "89cef39a45b2c5dc51f2c9a505838ee3dd7754b8f6c04ab2860bb6d968c924cd",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/e2e_camera_protocol.py",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "0cad7d93d377885a79d2f7ffce5c22a95beb91ef5da72a113c99a53da7e6bb1c",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/e2e_camera_protocol.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "0cad7d93d377885a79d2f7ffce5c22a95beb91ef5da72a113c99a53da7e6bb1c",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 26,
+      "line_end": 26,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 27,
+      "line_end": 27,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 28,
+      "line_end": 28,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 29,
+      "line_end": 29,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 31,
+      "line_end": 31,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 34,
+      "line_end": 34,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 36,
+      "line_end": 36,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 37,
+      "line_end": 37,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 38,
+      "line_end": 38,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/simulate_robot_mac.py",
+      "line": 40,
+      "line_end": 40,
+      "content_sha256": "fa51afe3ae373d39dd215c5b02bc5d4baf53d4d5450aa91394824a159cdbb26f",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_camera_modbus.py",
+      "line": 6,
+      "line_end": 6,
+      "content_sha256": "38811a4ffd2ce5625c4ca42428ddde44a1c5ad9048b7d432d575fdc0419b9609",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_camera_modbus.py",
+      "line": 14,
+      "line_end": 14,
+      "content_sha256": "38811a4ffd2ce5625c4ca42428ddde44a1c5ad9048b7d432d575fdc0419b9609",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_camera_modbus.py",
+      "line": 21,
+      "line_end": 21,
+      "content_sha256": "38811a4ffd2ce5625c4ca42428ddde44a1c5ad9048b7d432d575fdc0419b9609",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_camera_modbus.py",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "38811a4ffd2ce5625c4ca42428ddde44a1c5ad9048b7d432d575fdc0419b9609",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_camera_modbus.py",
+      "line": 29,
+      "line_end": 29,
+      "content_sha256": "38811a4ffd2ce5625c4ca42428ddde44a1c5ad9048b7d432d575fdc0419b9609",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 24,
+      "line_end": 24,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 27,
+      "line_end": 27,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 28,
+      "line_end": 28,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 31,
+      "line_end": 31,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 32,
+      "line_end": 32,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 33,
+      "line_end": 33,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 34,
+      "line_end": 34,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 36,
+      "line_end": 36,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 39,
+      "line_end": 39,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 40,
+      "line_end": 40,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 42,
+      "line_end": 42,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/test_modbus_exchange.py",
+      "line": 43,
+      "line_end": 43,
+      "content_sha256": "5fd38f9079ebe1a2df0022107fd5323447586a6a31d844aa9797a6bf3f6c8db4",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 30,
+      "line_end": 30,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 34,
+      "line_end": 34,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 46,
+      "line_end": 46,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 48,
+      "line_end": 48,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 50,
+      "line_end": 50,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 60,
+      "line_end": 60,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 71,
+      "line_end": 71,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 72,
+      "line_end": 72,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 73,
+      "line_end": 73,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 74,
+      "line_end": 74,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 75,
+      "line_end": 75,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 112,
+      "line_end": 112,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 120,
+      "line_end": 120,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 126,
+      "line_end": 126,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 134,
+      "line_end": 134,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 135,
+      "line_end": 135,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 140,
+      "line_end": 140,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/verify_modbus_reliability.py",
+      "line": 158,
+      "line_end": 158,
+      "content_sha256": "19679dc5bd0596bb9d74fb6a7e0c33ada98f56eb458befe9a69621df35b412f8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/e2e_camera_unique.py",
+      "line": 24,
+      "line_end": 24,
+      "content_sha256": "a0b24b666985a08f6dd4be896376691c8588eeb02850ec1cd5ac2c45b20d7ec3",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/e2e_camera_unique.py",
+      "line": 25,
+      "line_end": 25,
+      "content_sha256": "a0b24b666985a08f6dd4be896376691c8588eeb02850ec1cd5ac2c45b20d7ec3",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/e2e_camera_unique.py",
+      "line": 26,
+      "line_end": 26,
+      "content_sha256": "a0b24b666985a08f6dd4be896376691c8588eeb02850ec1cd5ac2c45b20d7ec3",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "scripts/e2e_camera_unique.py",
+      "line": 29,
+      "line_end": 29,
+      "content_sha256": "a0b24b666985a08f6dd4be896376691c8588eeb02850ec1cd5ac2c45b20d7ec3",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_protocol_api.py",
+      "line": 7,
+      "line_end": 7,
+      "content_sha256": "7a0a0da9c7ff985bd3a5621e7ebffd59ee384b3207048bbe24a0b23a8307c8d8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_protocol_api.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "7a0a0da9c7ff985bd3a5621e7ebffd59ee384b3207048bbe24a0b23a8307c8d8",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_worker_transport.py",
+      "line": 13,
+      "line_end": 13,
+      "content_sha256": "084caed50a9b158d53c2e06654f5759c0c9ce1e007754fa1bf5ad96f0271529e",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_worker_transport.py",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "084caed50a9b158d53c2e06654f5759c0c9ce1e007754fa1bf5ad96f0271529e",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_protocol.py",
+      "line": 7,
+      "line_end": 7,
+      "content_sha256": "783d0ec05e113210d2b488687160fca5e6446a1b8afdbecb47117d2c70c21d71",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_protocol.py",
+      "line": 13,
+      "line_end": 13,
+      "content_sha256": "783d0ec05e113210d2b488687160fca5e6446a1b8afdbecb47117d2c70c21d71",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_protocol.py",
+      "line": 121,
+      "line_end": 121,
+      "content_sha256": "783d0ec05e113210d2b488687160fca5e6446a1b8afdbecb47117d2c70c21d71",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_modbus_reliability.py",
+      "line": 9,
+      "line_end": 9,
+      "content_sha256": "329a1da555260982e155dafa244bdc466431c24b48f254738e2b5a8ad7280cac",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_modbus_reliability.py",
+      "line": 17,
+      "line_end": 17,
+      "content_sha256": "329a1da555260982e155dafa244bdc466431c24b48f254738e2b5a8ad7280cac",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_worker_protocol.py",
+      "line": 9,
+      "line_end": 9,
+      "content_sha256": "3cd8da50d594ac8f7d763e4bb910e92232d5e9dfbea7215a5ac3009ce68e1099",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_worker_protocol.py",
+      "line": 17,
+      "line_end": 17,
+      "content_sha256": "3cd8da50d594ac8f7d763e4bb910e92232d5e9dfbea7215a5ac3009ce68e1099",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_counter_reset.py",
+      "line": 6,
+      "line_end": 6,
+      "content_sha256": "26e50e2213b1fab36096563c3485d117b66e881bffe752e6ab7332c8f9283dc2",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_counter_reset.py",
+      "line": 14,
+      "line_end": 14,
+      "content_sha256": "26e50e2213b1fab36096563c3485d117b66e881bffe752e6ab7332c8f9283dc2",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_camera_counter_reset.py",
+      "line": 30,
+      "line_end": 30,
+      "content_sha256": "26e50e2213b1fab36096563c3485d117b66e881bffe752e6ab7332c8f9283dc2",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_robot_mac_simulator.py",
+      "line": 8,
+      "line_end": 8,
+      "content_sha256": "5a5a35555dfb337c3fe21129a138004943bc5a2cc17ce82c0f3e812cb3f30f34",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_robot_mac_simulator.py",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "5a5a35555dfb337c3fe21129a138004943bc5a2cc17ce82c0f3e812cb3f30f34",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_modbus_monitor.py",
+      "line": 12,
+      "line_end": 12,
+      "content_sha256": "39248033f74c7533e36aac4c1ed15e5f340613dac32ecb1e948a033975bddf4d",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "tests/test_modbus_monitor.py",
+      "line": 15,
+      "line_end": 15,
+      "content_sha256": "39248033f74c7533e36aac4c1ed15e5f340613dac32ecb1e948a033975bddf4d",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "TEST_OR_SIMULATOR"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "data/camera_modbus.json",
+      "line": 9,
+      "line_end": 9,
+      "content_sha256": "317f802a3f5d05bf1c8478cb689832aa676a02712b7c1370734bbddc88911bf6",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "data/camera_modbus.json",
+      "line": 10,
+      "line_end": 10,
+      "content_sha256": "317f802a3f5d05bf1c8478cb689832aa676a02712b7c1370734bbddc88911bf6",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "data/camera_modbus.json",
+      "line": 11,
+      "line_end": 11,
+      "content_sha256": "317f802a3f5d05bf1c8478cb689832aa676a02712b7c1370734bbddc88911bf6",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "deploy/raspberry-pi/camera_modbus.example.json",
+      "line": 9,
+      "line_end": 9,
+      "content_sha256": "317f802a3f5d05bf1c8478cb689832aa676a02712b7c1370734bbddc88911bf6",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "deploy/raspberry-pi/camera_modbus.example.json",
+      "line": 10,
+      "line_end": 10,
+      "content_sha256": "317f802a3f5d05bf1c8478cb689832aa676a02712b7c1370734bbddc88911bf6",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "deploy/raspberry-pi/camera_modbus.example.json",
+      "line": 11,
+      "line_end": 11,
+      "content_sha256": "317f802a3f5d05bf1c8478cb689832aa676a02712b7c1370734bbddc88911bf6",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/SIMULATEUR_ROBOT_MAC.md",
+      "line": 20,
+      "line_end": 20,
+      "content_sha256": "b7e83c1c76d14d8b69f54ef32f30fdcf71f457334d1d9e45f26e5106a1cd8193",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/SIMULATEUR_ROBOT_MAC.md",
+      "line": 21,
+      "line_end": 21,
+      "content_sha256": "b7e83c1c76d14d8b69f54ef32f30fdcf71f457334d1d9e45f26e5106a1cd8193",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/SIMULATEUR_ROBOT_MAC.md",
+      "line": 28,
+      "line_end": 28,
+      "content_sha256": "b7e83c1c76d14d8b69f54ef32f30fdcf71f457334d1d9e45f26e5106a1cd8193",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/SIMULATEUR_ROBOT_MAC.md",
+      "line": 30,
+      "line_end": 30,
+      "content_sha256": "b7e83c1c76d14d8b69f54ef32f30fdcf71f457334d1d9e45f26e5106a1cd8193",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/SIMULATEUR_ROBOT_MAC.md",
+      "line": 39,
+      "line_end": 39,
+      "content_sha256": "b7e83c1c76d14d8b69f54ef32f30fdcf71f457334d1d9e45f26e5106a1cd8193",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/SIMULATEUR_ROBOT_MAC.md",
+      "line": 42,
+      "line_end": 42,
+      "content_sha256": "b7e83c1c76d14d8b69f54ef32f30fdcf71f457334d1d9e45f26e5106a1cd8193",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/fiabilisation-resultat-camera-20261117.md",
+      "line": 50,
+      "line_end": 50,
+      "content_sha256": "891278d4c3b77fc956bc58b19635859a29b0cf92e67f660c7313436c9f8457e9",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 3,
+      "line_end": 3,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 7,
+      "line_end": 7,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 8,
+      "line_end": 8,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 9,
+      "line_end": 9,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 11,
+      "line_end": 11,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 16,
+      "line_end": 16,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 17,
+      "line_end": 17,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 24,
+      "line_end": 24,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 26,
+      "line_end": 26,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 27,
+      "line_end": 27,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 28,
+      "line_end": 28,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 32,
+      "line_end": 32,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 33,
+      "line_end": 33,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 34,
+      "line_end": 34,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 43,
+      "line_end": 43,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 44,
+      "line_end": 44,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 46,
+      "line_end": 46,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 47,
+      "line_end": 47,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 48,
+      "line_end": 48,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 50,
+      "line_end": 50,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 52,
+      "line_end": 52,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 58,
+      "line_end": 58,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 65,
+      "line_end": 65,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 67,
+      "line_end": 67,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/EXEMPLE-FONCTIONS-ROBOT-VISION.md",
+      "line": 70,
+      "line_end": 70,
+      "content_sha256": "ec585e0e0a8a359958e72618d78b655aa3652614b39f26dfed533ef17ef82a84",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 17,
+      "line_end": 17,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 18,
+      "line_end": 18,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 19,
+      "line_end": 19,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 20,
+      "line_end": 20,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 26,
+      "line_end": 26,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 27,
+      "line_end": 27,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 29,
+      "line_end": 29,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 31,
+      "line_end": 31,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 32,
+      "line_end": 32,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 43,
+      "line_end": 43,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 44,
+      "line_end": 44,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 46,
+      "line_end": 46,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/NOTE-ECHANGES-VISION-ROBOT-PI.md",
+      "line": 49,
+      "line_end": 49,
+      "content_sha256": "c44fe0f278226ee8369a9d674e6d9a2bb12cbf6c7dc7ac0be6581e9981689b4b",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 6,
+      "line_end": 6,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 8,
+      "line_end": 8,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 31,
+      "line_end": 31,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 37,
+      "line_end": 37,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 48,
+      "line_end": 48,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 50,
+      "line_end": 50,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 52,
+      "line_end": 52,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 54,
+      "line_end": 54,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 86,
+      "line_end": 86,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 88,
+      "line_end": 88,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 90,
+      "line_end": 90,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 92,
+      "line_end": 92,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 94,
+      "line_end": 94,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 96,
+      "line_end": 96,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 98,
+      "line_end": 98,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 131,
+      "line_end": 131,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 135,
+      "line_end": 135,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 137,
+      "line_end": 137,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 139,
+      "line_end": 139,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 152,
+      "line_end": 152,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 216,
+      "line_end": 216,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 225,
+      "line_end": 225,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 231,
+      "line_end": 231,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 275,
+      "line_end": 275,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 277,
+      "line_end": 277,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 279,
+      "line_end": 279,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 283,
+      "line_end": 283,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 300,
+      "line_end": 300,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 302,
+      "line_end": 302,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 390,
+      "line_end": 390,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 450,
+      "line_end": 450,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 452,
+      "line_end": 452,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 454,
+      "line_end": 454,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 465,
+      "line_end": 465,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 467,
+      "line_end": 467,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 469,
+      "line_end": 469,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/camera-modbus/guide-source.md",
+      "line": 477,
+      "line_end": 477,
+      "content_sha256": "c79e6bce30e373e7008b8a7ef283e09161164cd35030bd8ba1af7bf974926794",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 11,
+      "line_end": 11,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 12,
+      "line_end": 12,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 15,
+      "line_end": 15,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 16,
+      "line_end": 16,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 19,
+      "line_end": 19,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 20,
+      "line_end": 20,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 24,
+      "line_end": 24,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 27,
+      "line_end": 27,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 28,
+      "line_end": 28,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 31,
+      "line_end": 31,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 32,
+      "line_end": 32,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 35,
+      "line_end": 35,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 36,
+      "line_end": 36,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 39,
+      "line_end": 39,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 40,
+      "line_end": 40,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 43,
+      "line_end": 43,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 44,
+      "line_end": 44,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 47,
+      "line_end": 47,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 48,
+      "line_end": 48,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 52,
+      "line_end": 52,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 55,
+      "line_end": 55,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 56,
+      "line_end": 56,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 59,
+      "line_end": 59,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 60,
+      "line_end": 60,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 63,
+      "line_end": 63,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 64,
+      "line_end": 64,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 67,
+      "line_end": 67,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 68,
+      "line_end": 68,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 71,
+      "line_end": 71,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 72,
+      "line_end": 72,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 75,
+      "line_end": 75,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 76,
+      "line_end": 76,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 79,
+      "line_end": 79,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 80,
+      "line_end": 80,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 83,
+      "line_end": 83,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 84,
+      "line_end": 84,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 87,
+      "line_end": 87,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 88,
+      "line_end": 88,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 91,
+      "line_end": 91,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 92,
+      "line_end": 92,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 95,
+      "line_end": 95,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 96,
+      "line_end": 96,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 99,
+      "line_end": 99,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 100,
+      "line_end": 100,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 103,
+      "line_end": 103,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 104,
+      "line_end": 104,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 107,
+      "line_end": 107,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 108,
+      "line_end": 108,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 111,
+      "line_end": 111,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 112,
+      "line_end": 112,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 115,
+      "line_end": 115,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 116,
+      "line_end": 116,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 119,
+      "line_end": 119,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 120,
+      "line_end": 120,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 126,
+      "line_end": 126,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 127,
+      "line_end": 127,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 133,
+      "line_end": 133,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.json",
+      "line": 134,
+      "line_end": 134,
+      "content_sha256": "798977e1bc3905a9bb9f94cd1138d4090358053cbc44fc8c3c3c5298447b9415",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 13,
+      "line_end": 13,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 14,
+      "line_end": 14,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 15,
+      "line_end": 15,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 16,
+      "line_end": 16,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 17,
+      "line_end": 17,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 18,
+      "line_end": 18,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 19,
+      "line_end": 19,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 20,
+      "line_end": 20,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 21,
+      "line_end": 21,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 22,
+      "line_end": 22,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 23,
+      "line_end": 23,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 24,
+      "line_end": 24,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 28,
+      "line_end": 28,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 29,
+      "line_end": 29,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 33,
+      "line_end": 33,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-test-yolo-mapping.md",
+      "line": 37,
+      "line_end": 37,
+      "content_sha256": "9d8b3ca1918502689c4b03974b6d92f0a2f5bda826fdc225904b7d6501126fed",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-v5-blocages-20261118.json",
+      "line": 43,
+      "line_end": 43,
+      "content_sha256": "95e35c36bdb1235d057c599806db2b47271d96b8cca039ec6ed3700cf3686e30",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-v5-blocages-20261118.json",
+      "line": 51,
+      "line_end": 51,
+      "content_sha256": "95e35c36bdb1235d057c599806db2b47271d96b8cca039ec6ed3700cf3686e30",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/robot-v5-blocages-20261118.json",
+      "line": 59,
+      "line_end": 59,
+      "content_sha256": "95e35c36bdb1235d057c599806db2b47271d96b8cca039ec6ed3700cf3686e30",
+      "uncommitted": true,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/modbus-fiabilite-20261027/banc-tcp-contact.json",
+      "line": 8,
+      "line_end": 8,
+      "content_sha256": "06b708ab7df587c6f553c7640d82cb29387891d557f3a38fb2f0e845a1a52a11",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/modbus-fiabilite-20261027/banc-tcp-heartbeat.json",
+      "line": 8,
+      "line_end": 8,
+      "content_sha256": "d3fd284279aae26e36084977afc5cfd8f183e2f07d2cc4aa52507d479b3d7093",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/modbus-fiabilite-20261027/RECEPTION-MODBUS.md",
+      "line": 60,
+      "line_end": 60,
+      "content_sha256": "1922fa67c9fd6ad8b20c34b07260ef16e22b3c9b084834a9808f1009aae5841d",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "docs/audit/modbus-fiabilite-20261027/JOURNAL.md",
+      "line": 43,
+      "line_end": 43,
+      "content_sha256": "bdf6bce844edfd32318815e8eaa8603e81cf69ebd2152488b17ad06f65ec4b41",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "DOCUMENTATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "web/js/admin/camera-protocol.js",
+      "line": 4,
+      "line_end": 4,
+      "content_sha256": "5732b2d5f2b9b410792d5f304fb2acc6dd46b25530d8432e811c3020d9136c07",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "web/js/admin/camera-protocol.js",
+      "line": 10,
+      "line_end": 10,
+      "content_sha256": "5732b2d5f2b9b410792d5f304fb2acc6dd46b25530d8432e811c3020d9136c07",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "web/js/admin/camera-protocol.js",
+      "line": 19,
+      "line_end": 19,
+      "content_sha256": "5732b2d5f2b9b410792d5f304fb2acc6dd46b25530d8432e811c3020d9136c07",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "web/js/admin/modbus-monitor.js",
+      "line": 2,
+      "line_end": 2,
+      "content_sha256": "a435d0a8b7de7284c133019dde186b35f222848917a71da4d850cf70ab3dda38",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "web/js/admin/modbus-exchange.js",
+      "line": 15,
+      "line_end": 15,
+      "content_sha256": "177485eabd930dc85605bbcacfebc1b306228557a3afbb484dd587366a193d8c",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "web/js/admin/modbus-exchange.js",
+      "line": 16,
+      "line_end": 16,
+      "content_sha256": "177485eabd930dc85605bbcacfebc1b306228557a3afbb484dd587366a193d8c",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "requirements-runtime-pi.txt",
+      "line": 2,
+      "line_end": 2,
+      "content_sha256": "ecd4df340bec437f98e12ba9996846e2b3796fff0a9101afc9e5ca4ec2a611c1",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  },
+  {
+    "source": {
+      "version_source": "V7 local worktree, non confirmé déployé",
+      "branch": "developpement",
+      "commit": "ec7c6f986519df72ca5b60d9a435d16bfd7faf8b",
+      "file": "requirements-pi.txt",
+      "line": 2,
+      "line_end": 2,
+      "content_sha256": "eae80a907083d5bfd86c7619d6e44243e55c361b3e266bdae7b840fc9061b3c9",
+      "uncommitted": false,
+      "revision_scope": "WORKTREE_SHA256"
+    },
+    "scope": "APPLICATION_OR_CONFIGURATION"
+  }
+]
