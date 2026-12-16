@@ -59,23 +59,14 @@ SOFTWARE.
 
 ## Reprise 000.4 depuis /workspace
 
-Le client Codex recherche les compétences dans les dossiers parents du répertoire courant. Depuis /workspace il ne descend pas dans le dépôt. Sur une instance dédiée à SEGEPO, exécuter ce bloc Bash depuis le dépôt vérifié pendant la préparation de l’environnement, avant de démarrer le client. Le dossier utilisateur doit être accessible en écriture.
+Le client Codex recherche les compétences dans les dossiers parents du répertoire courant. Depuis /workspace il ne descend pas dans le dépôt. Sur une instance dédiée à SEGEPO, exécuter la commande suivante sur une branche vérifiée pendant la préparation de l’environnement, avant de démarrer le client. Le dossier utilisateur doit être accessible en écriture.
 
 ```bash
-set -eu
-racine=$(git rev-parse --show-toplevel)
-destination="$HOME/.agents/skills"
-mkdir -p "$destination"
-for nom in change-impact python-patterns python-testing security-review verification-loop; do
-    source_fiche="$racine/.agents/skills/segepo-$nom"
-    lien="$destination/segepo-$nom"
-    test -f "$source_fiche/SKILL.md"
-    if test -L "$lien" && test "$(readlink "$lien")" = "$source_fiche"; then
-        continue
-    fi
-    ln -sT "$source_fiche" "$lien"
-done
+bash /workspace/segepo-ihcm-/tools/setup-ecc.sh
 ```
+
+Dans la conversation de préparation de l’environnement dédié, sélectionner la branche qui contient le [script](../tools/setup-ecc.sh). Vérifier que le dépôt est monté au chemin indiqué. Exécuter la commande dans cette conversation puis choisir **Save for future chats** et attendre la fin de la publication. Ouvrir ensuite une tâche indépendante sur cet environnement. Avant toute réinstallation, vérifier le catalogue et invoquer $segepo-change-impact. Conserver la version de configuration, le commit, les cinq noms et le chemin chargé dans la PR. Si les liens manquent, laisser F-01 ouverte. Une publication Git seule ne capture pas le dossier utilisateur.
+
 
 Ces liens rendent les fiches visibles à toutes les sessions de cet utilisateur sur cette instance et suivent les changements de branche. Réexaminer les fiches après modification. Un conflit interrompt la procédure sans écraser le chemin existant. Pour revenir en arrière, retirer uniquement les liens créés après vérification de leur cible avec readlink. Refaire la préparation si une nouvelle instance ne conserve pas ces liens.
 
