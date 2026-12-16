@@ -56,3 +56,18 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Reprise 000.4 depuis /workspace
+
+Le client Codex recherche les compétences dans les dossiers parents du répertoire courant. Depuis /workspace il ne descend pas dans le dépôt. Sur une instance dédiée à SEGEPO, exécuter la commande suivante sur une branche vérifiée pendant la préparation de l’environnement, avant de démarrer le client. Le dossier utilisateur doit être accessible en écriture.
+
+```bash
+bash /workspace/segepo-ihcm-/tools/setup-ecc.sh
+```
+
+Dans la conversation de préparation de l’environnement dédié, sélectionner la branche qui contient le [script](../tools/setup-ecc.sh). Vérifier que le dépôt est monté au chemin indiqué. Exécuter la commande dans cette conversation puis choisir **Save for future chats** et attendre la fin de la publication. Ouvrir ensuite une tâche indépendante sur cet environnement. Avant toute réinstallation, vérifier le catalogue et invoquer $segepo-change-impact. Conserver la version de configuration, le commit, les cinq noms et le chemin chargé dans la PR. Si les liens manquent, laisser F-01 ouverte. Une publication Git seule ne capture pas le dossier utilisateur.
+
+
+Ces liens rendent les fiches visibles à toutes les sessions de cet utilisateur sur cette instance et suivent les changements de branche. Réexaminer les fiches après modification. Un conflit interrompt la procédure sans écraser le chemin existant. Pour revenir en arrière, retirer uniquement les liens créés après vérification de leur cible avec readlink. Refaire la préparation si une nouvelle instance ne conserve pas ces liens.
+
+Dans un nouveau client, interroger skills/list avec forceReload depuis /workspace, la racine du dépôt et docs. Attendre exactement cinq noms segepo- activés par dossier et vérifier que chaque chemin pointe vers la fiche Git correspondante. Le catalogue de la conversation Cloud doit être vérifié séparément selon la procédure F-01 ci-dessus.

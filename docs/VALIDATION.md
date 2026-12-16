@@ -23,6 +23,7 @@ def verifier(condition, message):
 
 names = 'change-impact python-patterns python-testing security-review verification-loop'.split()
 files = set('AGENTS.md README.md ROADMAP.md CHANGELOG.md .gitignore'.split())
+files.add('tools/setup-ecc.sh')
 files.update('docs/'+n+'.md' for n in 'REQUIREMENTS ARCHITECTURE MODBUS DECISIONS VALIDATION DEVELOPMENT ECC'.split())
 for name in names:
     p = Path('.agents/skills/segepo-'+name+'/SKILL.md')
@@ -40,7 +41,7 @@ for file in files:
     for target in re.findall(r'\]\((?!https://)([^)]+)\)',p.read_text()):
         verifier((p.parent/target).is_file(), f"Lien invalide dans {p} vers {target}")
     verifier(not re.search(r'-----BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{30,}|AKIA[A-Z0-9]{16}|sk-[A-Za-z0-9_-]{30,}',p.read_text()), f"Motif sensible dans {p}")
-print('17 fichiers, 5 fiches, 13 jalons, liens et motifs sensibles contrôlés')
+print('18 fichiers, 5 fiches, 13 jalons, liens et motifs sensibles contrôlés')
 PY
 ```
 
