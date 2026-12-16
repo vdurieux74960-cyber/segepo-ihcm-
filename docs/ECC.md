@@ -56,3 +56,27 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Reprise 000.4 depuis /workspace
+
+Le client Codex recherche les compétences dans les dossiers parents du répertoire courant. Depuis /workspace il ne descend pas dans le dépôt. Sur une instance dédiée à SEGEPO, exécuter ce bloc Bash depuis le dépôt vérifié pendant la préparation de l’environnement, avant de démarrer le client. Le dossier utilisateur doit être accessible en écriture.
+
+```bash
+set -eu
+racine=$(git rev-parse --show-toplevel)
+destination="$HOME/.agents/skills"
+mkdir -p "$destination"
+for nom in change-impact python-patterns python-testing security-review verification-loop; do
+    source_fiche="$racine/.agents/skills/segepo-$nom"
+    lien="$destination/segepo-$nom"
+    test -f "$source_fiche/SKILL.md"
+    if test -L "$lien" && test "$(readlink "$lien")" = "$source_fiche"; then
+        continue
+    fi
+    ln -sT "$source_fiche" "$lien"
+done
+```
+
+Ces liens rendent les fiches visibles à toutes les sessions de cet utilisateur sur cette instance et suivent les changements de branche. Réexaminer les fiches après modification. Un conflit interrompt la procédure sans écraser le chemin existant. Pour revenir en arrière, retirer uniquement les liens créés après vérification de leur cible avec readlink. Refaire la préparation si une nouvelle instance ne conserve pas ces liens.
+
+Dans un nouveau client, interroger skills/list avec forceReload depuis /workspace, la racine du dépôt et docs. Attendre exactement cinq noms segepo- activés par dossier et vérifier que chaque chemin pointe vers la fiche Git correspondante. Le catalogue de la conversation Cloud doit être vérifié séparément selon la procédure F-01 ci-dessus.
